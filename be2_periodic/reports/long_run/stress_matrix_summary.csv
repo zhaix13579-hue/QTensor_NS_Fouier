@@ -1,9 +1,0 @@
-case_name,initial_condition,parameter_regime,newton_tolerance,success,reason,conclusion,num_steps_completed,max_div_after_projection,min_q_margin,max_closure_iter,max_closure_grad_norm,closure_reset_count,closure_line_search_failure_count,closure_failure_count,newton_failure_count,runtime_total
-"case_01","baseline_mixed","default","default",1,"completed","bounded_long_run_passed",3,1.564198416109481e-07,0.3094809798467701,8,8.385219042753905e-07,30,0,0,0,0.9562222916666666
-"case_02","near_boundary_admissible_q","default","default",1,"completed","bounded_long_run_passed",3,7.25737825230621e-07,0.09639730366722291,12,7.68474225095092e-07,64,0,0,0,1.088523125
-"case_03","stronger_velocity_vortex","default","default",1,"completed","bounded_long_run_passed",3,2.277909912296635e-07,0.3091625531583191,8,7.321862071207717e-07,30,0,0,0,0.8981862083333333
-"case_04","baseline_mixed","eta_half","default",1,"completed","bounded_long_run_passed",3,1.575272606329773e-07,0.3094809798793201,8,8.385234475801209e-07,30,0,0,0,0.8577932916666666
-"case_05","baseline_mixed","rho_s_half","default",1,"completed","bounded_long_run_passed",3,3.108805247727527e-07,0.3094809724953125,8,8.385217851304515e-07,30,0,0,0,0.986855875
-"case_06","baseline_mixed","c_one_point_five","default",1,"completed","bounded_long_run_passed",3,2.206422074783796e-07,0.3094809975362725,8,8.389195913223367e-07,30,0,0,0,0.8729530833333333
-"case_07","near_boundary_admissible_q","default","tighter",1,"completed","bounded_long_run_passed",3,7.25737825230621e-07,0.09639730366722291,12,7.68474225095092e-07,64,0,0,0,1.145310708333333
-"case_08","stronger_velocity_vortex","c_one_point_five","default",1,"completed","bounded_long_run_passed",3,3.273889374297174e-07,0.3091625895860928,8,7.35978747019052e-07,29,0,0,0,1.075465583333333

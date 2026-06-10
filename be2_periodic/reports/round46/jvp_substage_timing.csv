@@ -1,2 +1,0 @@
-unpack_time,q_part_time,velocity_part_time,gradient_fft_time,divergence_fft_time,closure_term_time,chemical_potential_term_time,mobility_term_time,stress_term_time,core_apply_time,pack_time,total_time,call_count
-0.002220041666666667,0,0,0,0,0,0,0,0,9.916659250000002,0.0004334583333333333,9.921579500000002,39

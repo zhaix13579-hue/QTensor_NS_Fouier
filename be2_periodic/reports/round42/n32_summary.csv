@@ -1,2 +1,0 @@
-case_name,Nx,Ny,num_steps_requested,num_steps_completed,success,reason,conclusion,runtime_total,max_div_after_projection,min_q_margin,max_closure_iter,max_closure_grad_norm,closure_failure_count,newton_failure_count,max_newton_iterations,max_gmres_iterations,threshold_pass
-"round42_n32_archive_case",32,32,4,4,1,"completed","n32_bounded_smoke_completed",64.87549016666667,2.631869009132408e-10,0.3085149523233015,8,9.181477891479992e-07,0,0,2,16,1

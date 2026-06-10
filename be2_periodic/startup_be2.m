@@ -1,12 +1,13 @@
 function startup_be2()
-%STARTUP_BE2 Add BE2 periodic prototype paths.
+%STARTUP_BE2 Add BE2 periodic core paths.
     root = fileparts(mfilename('fullpath'));
-    addpath(genpath(fullfile(root, 'src')));
-    addpath(genpath(fullfile(root, 'tests')));
-    addpath(genpath(fullfile(root, 'examples')));
+    add_if_dir(fullfile(root, 'src'));
+    add_if_dir(fullfile(root, 'examples'));
+    add_if_dir(fullfile(root, 'tests'));
+end
 
-    old_matlab = fullfile(root, '..', 'matlab');
-    if exist(old_matlab, 'dir')
-        addpath(genpath(old_matlab));
+function add_if_dir(path_value)
+    if exist(path_value, 'dir') == 7
+        addpath(genpath(path_value));
     end
 end

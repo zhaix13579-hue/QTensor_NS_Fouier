@@ -1,2 +1,0 @@
-case_name,grid,jvp_time_legacy,jvp_time_pointwise,speedup,jvp_rel_error,uses_global_sparse,uses_finite_difference_jvp,recommendation
-deterministic_analytic_jvp,4x4,0.4494195416666666,0.636115125,0.7065066117814235,0,0,0,accept_pointwise_closure_apply_as_default_off_production_candidate_path

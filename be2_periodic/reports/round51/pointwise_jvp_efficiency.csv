@@ -1,2 +1,0 @@
-case_name,grid,worker_count,runtime_before,runtime_after,runtime_per_apply_before,runtime_per_apply_after,gmres_iterations_before,gmres_iterations_after,linear_residual_before,linear_residual_after,newton_residual_before,newton_residual_after,speedup,equivalence_pass,recommendation,reason
-"expanded_pointwise_jvp_local_apply",8,0,0.1412879305555556,0.1359425694444444,0.1412879305555556,0.1359425694444444,NaN,NaN,NaN,NaN,NaN,NaN,1.039320730312484,1,"safe_partial_pointwise_subpath","partial_full_path_timing_not_production_speedup"

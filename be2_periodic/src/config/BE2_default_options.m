@@ -54,11 +54,6 @@ function opts = BE2_default_options(opts)
     opts = set_default(opts, 'use_round52_pointwise_M_DIplus_jvp', false);
     opts = set_default(opts, 'use_round53_pointwise_closure_blocks', false);
     opts = set_default(opts, 'use_gmres_shape_buffers', false);
-    opts = set_default(opts, 'use_P0_preconditioner', false);
-    opts = set_default(opts, 'use_round51_preconditioner_smoke', false);
-    opts = set_default(opts, 'use_round52_preconditioner', false);
-    opts = set_default(opts, 'use_round52_preconditioner_smoke', false);
-    opts = set_default(opts, 'round52_preconditioner_candidate', "none");
 
     opts = set_default(opts, 'picard_max_iter', 30);
     opts = set_default(opts, 'picard_res_tol', 1.0e-8);

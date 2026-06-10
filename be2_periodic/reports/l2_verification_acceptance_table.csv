@@ -1,4 +1,0 @@
-case_name,primary_L2_pass,q_L2_pass,v_L2_pass,combined_qv_L2_pass,last_valid_order_q,last_valid_order_v,last_valid_order_combined_qv,reason
-case_01_small_amplitude_q_dominated,1,1,1,1,2.00204172794941,2.00020582589898,2.00025855969691,primary_q_v_combined_L2_orders_pass
-case_02_velocity_dominated,1,1,1,1,1.99976135418901,2.00020328283004,2.00020326925432,primary_q_v_combined_L2_orders_pass
-case_03_mixed_qv_coupled,1,1,1,1,2.00111146419664,2.0002030277255,2.00020330514989,primary_q_v_combined_L2_orders_pass

@@ -15,3 +15,6 @@ cmake-build-*/
 # Runtime caches
 *.mex*
 __pycache__/
+
+# Local BE2 run outputs
+be2_periodic/output/

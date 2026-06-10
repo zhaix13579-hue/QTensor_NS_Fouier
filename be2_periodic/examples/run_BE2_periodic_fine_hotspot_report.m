@@ -1,9 +1,0 @@
-function hotspot = run_BE2_periodic_fine_hotspot_report()
-%RUN_BE2_PERIODIC_FINE_HOTSPOT_REPORT Round 45 hotspot report example.
-    startup_be2();
-    profile = BE2_run_periodic_fine_profiled_case(struct( ...
-        'Nx', 8, 'Ny', 8, 'num_steps', 3, ...
-        'profile_runtime', true, 'profile_fine_grained', true, ...
-        'save_lightweight', false));
-    hotspot = BE2_periodic_fine_hotspot_report(profile, struct());
-end
