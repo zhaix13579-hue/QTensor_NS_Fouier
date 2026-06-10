@@ -1,0 +1,2 @@
+case_name,grid,worker_count,runtime_before,runtime_after,runtime_per_apply_before,runtime_per_apply_after,gmres_iterations_before,gmres_iterations_after,linear_residual_before,linear_residual_after,newton_residual_before,newton_residual_after,speedup,equivalence_pass,recommendation,reason
+"P0_right_preconditioned_GMRES",NaN,0,0.2894757916666666,0.6496118749999999,NaN,NaN,4,13,6.088223401409956e-13,0.0002779945959017298,1.508771746303524e-10,0.0002779947829611086,0.445613454444112,0,"P0_not_equivalent_enough_for_smoke","P0_not_equivalent_enough_for_smoke"

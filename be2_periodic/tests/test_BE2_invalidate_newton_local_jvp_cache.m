@@ -1,0 +1,13 @@
+function diag = test_BE2_invalidate_newton_local_jvp_cache()
+%TEST_BE2_INVALIDATE_NEWTON_LOCAL_JVP_CACHE Manual invalidation.
+    cache = struct('valid', true);
+    out = BE2_invalidate_newton_local_jvp_cache(cache, ...
+        "newton_base_state_changed");
+    if out.valid || string(out.invalidated_reason) ~= ...
+            "newton_base_state_changed"
+        error('test_BE2_invalidate_newton_local_jvp_cache:Failed', ...
+            'Newton-local cache invalidation failed.');
+    end
+    diag = struct('valid_after_invalidation', out.valid, ...
+        'reason', out.invalidated_reason);
+end

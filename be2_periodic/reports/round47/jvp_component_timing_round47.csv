@@ -1,0 +1,2 @@
+unpack_time,constant_operator_access_time,q_component_apply_time,velocity_component_apply_time,fft_derivative_time,closure_dependent_term_time,core_apply_time,pack_time,total_time,call_count,split_completeness
+7.583333333333334e-05,0.000577375,0,0,0,0,0.02532083333333333,3.529166666666667e-05,0.02606383333333333,1,"partial"

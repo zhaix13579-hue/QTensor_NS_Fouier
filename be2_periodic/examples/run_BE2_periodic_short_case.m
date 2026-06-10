@@ -1,0 +1,16 @@
+function [result, run_info] = run_BE2_periodic_short_case()
+%RUN_BE2_PERIODIC_SHORT_CASE Minimal production-candidate periodic run.
+%   This short example is not a production-grade validation campaign.
+    root = fileparts(fileparts(mfilename('fullpath')));
+    addpath(genpath(fullfile(root, 'src')));
+
+    opts = BE2_make_periodic_solver_options(struct( ...
+        'Nx', 4, 'Ny', 4, 'dt', 1.0e-3, 'num_steps', 3, ...
+        'initial_case', "case_03_mixed_qv_smooth", ...
+        'save_lightweight', false));
+
+    [result, run_info] = BE2_run_periodic_case(opts);
+    fprintf('success=%d reason=%s completed=%d final_step=%d\n', ...
+        run_info.success, run_info.reason, run_info.num_steps_completed, ...
+        result.final_state.step);
+end

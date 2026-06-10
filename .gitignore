@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+
+# MATLAB/editor scratch files
+*.asv
+*.m~
+*.tmp
+
+# Local build and IDE artifacts
+build/
+cmake-build-*/
+.idea/
+.vscode/
+
+# Runtime caches
+*.mex*
+__pycache__/

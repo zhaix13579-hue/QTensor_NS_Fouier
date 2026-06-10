@@ -1,0 +1,6 @@
+function bench = run_BE2_round49_optimization_benchmark()
+%RUN_BE2_ROUND49_OPTIMIZATION_BENCHMARK Round 49 bounded benchmark.
+    bench = BE2_run_round49_optimization_benchmark(struct('Nx', 8, ...
+        'Ny', 8, 'num_steps', 4, 'profile_runtime', true, ...
+        'profile_fine_grained', true, 'save_lightweight', false));
+end

@@ -1,0 +1,26 @@
+function diag = test_BE2_integrate_closure_pointwise_blocks_in_jvp()
+%TEST_BE2_INTEGRATE_CLOSURE_POINTWISE_BLOCKS_IN_JVP Round 53 JVP audit.
+    audit = BE2_integrate_closure_pointwise_blocks_in_jvp( ...
+        struct('Nx', 4, 'Ny', 4));
+    if ~audit.success || audit.jvp_rel_error > 1.0e-10 || ...
+            audit.q_jvp_rel_error > 1.0e-10 || ...
+            audit.uses_finite_difference_jvp || ...
+            audit.uses_global_sparse_production || ...
+            audit.uses_residual_differencing_matvec
+        error('test_BE2_integrate_closure_pointwise_blocks_in_jvp:Failed', ...
+            'legacy analytic JVP and Round 53 pointwise JVP differ.');
+    end
+    if audit.pointwise_apply_mode ~= ...
+            "round53_pointwise_closure_block_after_DIplus_vector"
+        error('test_BE2_integrate_closure_pointwise_blocks_in_jvp:BadMode', ...
+            'Round 53 JVP did not use the unified closure block helper.');
+    end
+    diag = struct();
+    diag.jvp_rel_error = audit.jvp_rel_error;
+    diag.q_jvp_rel_error = audit.q_jvp_rel_error;
+    diag.jvp_time_legacy = audit.jvp_time_legacy;
+    diag.jvp_time_pointwise = audit.jvp_time_pointwise;
+    diag.speedup = audit.speedup;
+    diag.uses_finite_difference_jvp = audit.uses_finite_difference_jvp;
+    diag.uses_global_sparse_production = audit.uses_global_sparse_production;
+end

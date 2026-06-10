@@ -1,0 +1,2152 @@
+Running 252 BE2 tests...
+Running test_BE2_Dmu_plus_jvp_direct ... PASS
+  relative_error = 2.229914025703112e-09
+  absolute_error = 9.787046312270675e-10
+  fd_epsilon = 1e-06
+  c24 = 0.05
+Running test_BE2_Iplus_radau ... PASS
+  same_state_relative_error = 1.68828645343995e-16
+  node_error = 0
+  weight_error = 0
+  stage_error = 3.469446951953614e-18
+  linear_relative_error = 9.188134278575598e-17
+  linear_stage_error = 0
+  radau_nodes_nq5 = [0.057104196 0.27684301 0.58359043 0.86024014 1]
+  radau_weights_nq5 = [0.14371356 0.28135602 0.31182652 0.2231039 0.04]
+Running test_BE2_Iplus_radau_jvp ... PASS
+  nq = [2 3 5]
+  relative_errors = [4.4700987e-09 3.3745175e-09 2.6784719e-09]
+  max_relative_error = 4.470098700557644e-09
+  max_absolute_error = 7.23874876706887e-10
+  fd_epsilon = 1e-06
+Running test_BE2_Q_residual_context ... PASS
+  qbar_error = 0
+  vbar_error = 0
+  grad_relative_error = 0
+  mu_minus_relative_error = 0
+  projection_count = 0
+  qbar_proj_minus_raw_norm = 4.570693410317404e-17
+Running test_BE2_advect_qfield_periodic ... PASS
+  constant_error = 0
+  dx_relative_error = 0
+  dy_relative_error = 0
+  mixed_relative_error = 0
+Running test_BE2_advect_vfield_periodic ... PASS
+  constant_target_inf = 0
+  x_advection_relative_error = 1.309359936801534e-15
+  y_advection_relative_error = 1.318226221304002e-15
+  trigonometric_relative_error = 1.366233008898496e-15
+Running test_BE2_apply_startup_policy ... PASS
+  source = fft_first_order_startup
+  final_residual_norm = 7.069548519859261e-14
+  residual_reduction_ratio = 5.619048439355569e-09
+  div_after_projection = 8.457093067546549e-09
+  pressure_mean = -2.415845301584341e-13
+  q_distance_to_lower = 0.3103835986734353
+  first_order_projection_factor = 1
+  parameter_warning_present = 1
+  full_parameter_source = full_parameter_first_order_startup
+  full_parameter_residual_reduction_ratio = 5.62339169165531e-09
+  full_parameter_warning_present = 0
+  constant_history_dt_consumed = 0
+Running test_BE2_c24_nonzero_sensitivity ... PASS
+  mu_diff_norm = 0.05506947706574536
+  Dmu_diff_norm = 0.02716178537904648
+  mu_relative_diff = 0.007104601810656742
+  Dmu_relative_diff = 0.009035508728993792
+  c24_on = 0.05
+  c24_off = 0
+Running test_BE2_check_periodic_solver_diagnostic_thresholds ... PASS
+  normal_pass = 1
+  high_div_pass = 0
+  closure_bad_pass = 0
+  pressure_warning_count = 1
+  pressure_diagnostic_only = 1
+Running test_BE2_closure_bfgs_linesearch_solver ... PASS
+  iter = 10
+  grad_norm_final = 3.332135577808814e-07
+  line_search_iterations = 100
+  min_alpha = 0.0078125
+  reset_invalid_direction_count = 1
+Running test_BE2_closure_bfgs_options ... PASS
+  production_tol = 1e-06
+  production_max_iteration = 100
+  strict_tol = 1e-10
+  strict_max_iteration = 300
+  wolfe_rho = 0.05
+  wolfe_sigma = 0.9
+Running test_BE2_closure_failure_handling ... PASS
+  invalid_q_reason = q_not_admissible
+  invalid_a0_reason = initial_point_invalid
+  line_search_failure_reason = no_positive_admissible_initial_bracket
+  nan_failure_reason = nonfinite_initial_line_search_value
+  max_iteration_reason = max_iteration_reached
+  near_boundary_iter = 12
+  near_boundary_grad_norm = 6.138957804033683e-07
+Running test_BE2_closure_from_qbar_periodic ... PASS
+  admissible_projection_count = 0
+  projected_projection_count = 16
+  projected_max_correction = 0.173340928221365
+  min_eig_M = 0.02812324265820403
+  min_eig_M_inv = 0.2638501880296853
+  max_cond_M = 134.7650255134084
+Running test_BE2_closure_pointwise_compare_audit ... PASS
+  case_count = 5
+  max_closure_block_rel_l2 = 2.155865950429671e-08
+  smoke_pass = 1
+  strict_pass = 0
+  max_final_grad_norm = 6.138958697064908e-07
+  max_iter = 12
+Running test_BE2_closure_projection_policy ... PASS
+  raw_qbar_error = 0
+  raw_after_error = 0
+  projected_change_inf = 0.8599999999999999
+  interior_projection_error = 1.387778780781446e-17
+  inadmissible_projection_count = 16
+  interior_projection_count = 0
+Running test_BE2_closure_strict_mode_audit ... PASS
+  production_tol = 1e-06
+  strict_tol = 1e-10
+  production_grad_norm = 3.332135602389235e-07
+  strict_grad_norm = 1.513882697897626e-07
+  production_iter = 10
+  strict_iter = 300
+  strict_success = 0
+  strict_status = failed
+Running test_BE2_compare_startup_L2_consistency ... PASS
+  policies = legacy_smoke_startup,fft_first_order_startup,full_parameter_first_order_startup
+  q_l2_orders size = [3 2]
+  v_l2_orders size = [3 2]
+  vtilde_l2_orders size = [3 2]
+  combined_qv_l2_orders size = [3 2]
+  conclusion = full_parameter_startup_improves_L2_consistency
+Running test_BE2_compare_startup_parameter_regimes ... PASS
+  parameter_warnings = [false true]
+  startup_q_orders size = [2 2]
+  startup_v_orders size = [2 2]
+  self_convergence_q_orders size = [2 2]
+  self_convergence_v_orders size = [2 2]
+  self_convergence_vtilde_orders size = [2 2]
+  self_convergence_combined_qv_orders size = [2 2]
+  conclusion = both_regimes_first_order
+Running test_BE2_compare_startup_policies_convergence ... PASS
+  policies = legacy_smoke_startup,first_order_startup,fft_first_order_startup
+  v_last_orders = [1.5862252;1.5862252;1.5853711]
+  q_last_orders = [1.9198175;1.9198175;1.5849433]
+  startup_residuals = [NaN;NaN;2.4002436e-13]
+  startup_policy_conclusion = startup_policy_not_dominant
+Running test_BE2_compare_startup_policies_velocity ... PASS
+  policies = constant_history,first_order_startup,fft_first_order_startup
+  v_last_orders = [1.5862252;1.5862252;1.5853711]
+  q_last_orders = [1.9198175;1.9198175;1.5849433]
+  v_order_difference = 0.0008540356970332397
+  startup_policy_conclusion = startup_policy_not_dominant
+Running test_BE2_compare_unscaled_scaled_gmres_projection_stress ... PASS
+  unscaled_flag = 0
+  unscaled_relres = 2.866646609327575e-07
+  unscaled_explicit_linear_residual_ratio = 2.866646609327575e-07
+  scaled_flag = 0
+  scaled_relres = 6.5566962946482e-07
+  scaled_explicit_linear_residual_ratio = 6.449251128339029e-07
+  scaled_over_unscaled_ratio = 2.249754506660945
+  q_scale = 0.804466887728449
+  v_scale = 1.243059242405455
+  res_q_scale = 0.804466887728449
+  res_v_scale = 1.243059242405455
+  recommendation = scaled_comparable
+  projection_count = 16
+  qbar_raw_mutation_inf = 0
+  q_margin_min_distance_to_lower = 0.3100424564455617
+  q_margin_min_distance_to_upper = 0.6470610371620071
+  q_margin_close_to_boundary = 0
+Running test_BE2_compare_unscaled_scaled_gmres_smooth ... PASS
+  unscaled_flag = 0
+  unscaled_relres = 2.857607580514005e-09
+  unscaled_explicit_linear_residual_ratio = 2.857607580514005e-09
+  scaled_flag = 0
+  scaled_relres = 3.367884827666718e-09
+  scaled_explicit_linear_residual_ratio = 3.339292345480962e-09
+  scaled_over_unscaled_ratio = 1.168562250552371
+  q_scale = 1.04878565547213
+  v_scale = 0.9534836739827752
+  res_q_scale = 1.04878565547213
+  res_v_scale = 0.9534836739827752
+  recommendation = scaled_comparable
+  q_margin_min_distance_to_lower = 0.3103815007091529
+  q_margin_close_to_boundary = 0
+Running test_BE2_compare_vtilde_vprojected_errors ... PASS
+  vtilde_l2 = [3.3132821e-07 1.4204728e-07 4.7348589e-08]
+  vprojected_l2 = [2.0899142e-08 8.9566171e-09 2.9846936e-09]
+  projection_correction_l2 = [3.3066803e-07 1.4176448e-07 4.7254404e-08]
+  vtilde_order = [1.2218898 1.5849779]
+  vprojected_order = [1.2224179 1.5853711]
+  projection_correction_order = [1.2218875 1.5849754]
+  max_div_vtilde_l2 = 0.06415416003776313
+  max_div_vprojected_l2 = 1.220613691580456e-09
+Running test_BE2_complete_scheme_full_parameter_startup_L2_experiment ... PASS
+  case_name = case_03_mixed_qv_coupled
+  ntime_list = [2 4 8]
+  q_l2_errors = [6.409554e-10 1.6019106e-10 4.0016924e-11]
+  v_l2_errors = [3.665998e-08 9.16242e-09 2.2902827e-09]
+  vtilde_l2_errors = [3.6660305e-08 9.1624885e-09 2.290299e-09]
+  combined_qv_l2_errors = [3.6665582e-08 9.1638202e-09 2.2906322e-09]
+  q_l2_orders = [2.0004303 2.0011115]
+  v_l2_orders = [2.0004054 2.000203]
+  vtilde_l2_orders = [2.0004074 2.0002035]
+  combined_qv_l2_orders = [2.0004054 2.0002033]
+  acceptance_pass = 1
+  conclusion = complete_scheme_startup_L2_second_order_verified
+Running test_BE2_compute_adjacent_ntime_differences ... PASS
+  q_l2 = [2 0.5]
+  v_l2 = [3 0.75]
+  vtilde_l2 = [5 1.25]
+  combined_qv_l2 = [3.6055513 0.90138782]
+  p_zero_mean_l2 = [0 0.5]
+  gradp_l2 = [0 0.5]
+  valid = [true true]
+Running test_BE2_compute_qbar ... PASS
+  constant_error = 6.938893903907228e-18
+  qbar_norm = 0.8124038404635963
+  extrapolation_errors = [0.0040433775 0.00098341565 0.00024244852 6.0191143e-05]
+  extrapolation_ratios = [4.1115651 4.0561834 4.0279766]
+  no_projection_error = 0
+Running test_BE2_compute_vbar ... PASS
+  constant_error = 5.551115123125783e-17
+  vbar_norm = 8.197560612767678
+  extrapolation_errors = [0.0018992214 0.00048854256 0.0001238877 3.1193053e-05]
+  extrapolation_ratios = [3.8875249 3.9434307 3.9716439]
+  no_projection_error = 0
+Running test_BE2_continuous_forced_accuracy_experiment ... PASS
+  model = velocity_pressure_only
+  dt_list = [0.001 0.0005 0.00025]
+  q_errors = [2.0727995e-12 5.1819984e-13 1.2954995e-13]
+  v_errors = [4.5485782e-11 1.1371448e-11 2.8428661e-12]
+  vtilde_errors = [4.8587583e-11 1.1569902e-11 2.8553412e-12]
+  p_zero_mean_errors = [1.3948842e-10 3.4876142e-11 8.7274294e-12]
+  gradp_errors = [1.3948842e-10 3.4876142e-11 8.7274294e-12]
+  q_orders = [2.0000001 2.0000001]
+  v_orders = [1.9999996 1.999998]
+  vtilde_orders = [2.070211 2.0186416]
+  is_informative = 1
+  max_div_after_projection = 5.564610712752965e-17
+  min_q_distance_to_lower = 0.3253333340558333
+  notes = velocity_pressure_only continuous forced smoke shows promising velocity order; this is not a production-grade BE2 claim
+Running test_BE2_continuous_forced_jvp_operator_experiment ... PASS
+  R_base_inf = 0
+  J_relative_error = 1.381020251457176e-10
+  R_base_norm = 0.0001186769212267605
+  used_analytic_jvp = 1
+Running test_BE2_continuous_forcing_full_be2_terms ... PASS
+  f_Q_norm = 0.06511936690653281
+  f_v_norm = 0.4384739828850008
+  projection_count = 0
+  q_distance_to_lower = 0.3326763729294082
+  div_v_exact_l2 = 4.223858393125677e-18
+  pressure_mean = -1.014344469637291e-20
+Running test_BE2_continuous_forcing_simplified_model ... PASS
+  f_Q_norm = 0.03971244703400961
+  f_v_norm = 0.1676529890936413
+  rho_v_t_norm = 0.1667100232037657
+  gradp_norm = 0.04942180885273309
+  viscous_norm = 0.2240253223729058
+  div_v_l2 = 4.01601243541666e-18
+  pressure_mean = -1.52146494429685e-20
+Running test_BE2_convergence_initial_state ... PASS
+  q_min_lambda = -0.02288738520843529
+  q_max_lambda = 0.01978766650534866
+  q_distance_to_lower = 0.310445948124898
+  q_distance_to_upper = 0.6468790001613179
+  pressure_mean = 1.301042606982605e-18
+  derivative_norm = 0.01727862186635045
+  divergence_norm = 0.2566257748048493
+Running test_BE2_convergence_protocol_v2_no_production_runner ... PASS
+  smoke_trajectory_helper_count = 1
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_coupled_directional_audit_fixture ... PASS
+  R_base_absolute_error = 0
+  R_base_relative_error = 0
+  Jfd_absolute_error = 5.782596623760128e-13
+  Jfd_relative_error = 2.703795782499765e-13
+  fd_eps_list = [0.0001 3e-05 1e-05 3e-06]
+  fd_pairwise_relative_differences = [1.1126839e-12 2.4703186e-12 7.7131317e-12]
+  fd_convergence_ratios = [0.45039794 0.31817062]
+  R_base_norm = 0.05196063015114649
+  dU_norm = 0.9999999999999999
+  q_admissibility_error = 0
+Running test_BE2_directional_audit_no_production_fd ... PASS
+  production_forbidden_hit_count = 0
+  utility_contains_centered_difference = 1
+  test_contains_centered_difference = 1
+Running test_BE2_div_N_mu_periodic ... PASS
+  zero_mu_inf = 0
+  constant_N_mu_inf = 0
+  simple_block_relative_error = 1.03894432766485e-15
+  real_closure_norm = 0.1896476848503606
+Running test_BE2_div_kappaM4_periodic ... PASS
+  constant_velocity_inf = 0
+  simple_block_relative_error = 4.404367793773945e-15
+  v3_contribution_norm = 0.7542472332656509
+  real_closure_norm = 0.05691129651028813
+Running test_BE2_div_sym_kappa_periodic ... PASS
+  constant_inf = 0
+  analytic_relative_error = 3.48855947947009e-15
+  third_laplacian_relative_error = 5.018702364228703e-15
+Running test_BE2_estimate_orders_from_adjacent_differences ... PASS
+  second_order_q = [2 2]
+  first_order_v = [1 1]
+  valid_all = [true true]
+  bad_q_orders = [NaN NaN]
+  bad_warning_count = 12
+Running test_BE2_estimate_qv_block_scales ... PASS
+  q_scale = 1.072200637339021
+  v_scale = 0.9326612624310611
+  res_q_scale = 1.072200637339021
+  res_v_scale = 0.9326612624310611
+  q_to_q_response_norm = 1.0004443255511
+  q_to_v_response_norm = 0.0001480210317525526
+  v_to_q_response_norm = 1.40501407266585e-05
+  v_to_v_response_norm = 1.150125009676152
+  valid = 1
+  operator_mutation_inf = 0
+Running test_BE2_estimate_temporal_order ... PASS
+  second_order_q = 2
+  first_order_v = 1
+  second_order_combined = 2
+  bad_valid = 0
+  warning_count = 3
+Running test_BE2_evaluate_manufactured_forcing ... PASS
+  forcing_R_norm = 0.0002872818608452981
+  forced_exact_norm = 0
+  projection_v_l2 = 1.622748178747357e-18
+  projection_p_zero_mean_l2 = 1.170201142955401e-14
+  q_distance_to_lower = 0.3253333593433192
+Running test_BE2_exact_history_self_convergence_experiment ... PASS
+  ntime_list = [2 4 8 16]
+  dt_list = [0.001 0.0005 0.00025 0.000125]
+  q_diffs = [5.7705624e-12 1.4471436e-12 3.5308533e-13]
+  v_diffs = [3.4614157e-11 8.6534372e-12 2.1633982e-12]
+  vtilde_diffs = [1.1860901e-08 2.9613462e-09 7.3985251e-10]
+  combined_qv_diffs = [3.5091869e-11 8.7736082e-12 2.1920222e-12]
+  q_orders = [1.9955039 2.0351193]
+  v_orders = [2.000017 1.999974]
+  vtilde_orders = [2.0018885 2.0009436]
+  combined_qv_orders = [1.9998946 2.0009079]
+  max_div_after_projection = 2.169543523649919e-14
+  min_q_distance_to_lower = 0.3326666666817111
+  conclusion = ntime_doubling_framework_recovers_second_order_with_exact_history
+Running test_BE2_exact_state_truncation_residual_scaling ... PASS
+  dt_list = [0.001 0.0005 0.00025 0.000125]
+  RQ_norm = [3.4425737e-11 4.3034781e-12 5.3795041e-13 6.7247657e-14]
+  Rv_norm = [3.0808059e-10 3.8516321e-11 4.8149553e-12 6.0189378e-13]
+  R_norm = [3.0999803e-10 3.8755992e-11 4.8449133e-12 6.0563881e-13]
+  RQ_orders = [2.9999125 2.999958 2.9999173]
+  Rv_orders = [2.999766 2.9998756 2.9999416]
+  R_orders = [2.9997678 2.9998766 2.9999413]
+  RQ_over_dt_orders = [1.9999125 1.999958 1.9999173]
+  Rv_over_dt_orders = [1.999766 1.9998756 1.9999416]
+  R_over_dt_orders = [1.9997678 1.9998766 1.9999413]
+  projection_count = [0 0 0 0]
+  min_q_distance_to_lower = 0.3326763008043946
+  max_div_vprojected_l2 = 1.194818720003182e-18
+  scaling_conclusion = residual_scaling_consistent_with_third_order_local_residual_smoke
+Running test_BE2_export_bounded_smoke_suite_per_case ... PASS
+  case_export_count = 3
+  summary_csv_exists = 1
+  summary_md_exists = 1
+  pressure_diagnostic_only = 1
+  saved_heavy_blocks = 0
+Running test_BE2_export_l2_verification_tables ... PASS
+  primary_error_rows = 9
+  primary_order_rows = 6
+  acceptance_rows = 3
+  pressure_rows = 9
+  path_count = 10
+  pressure_diagnostic_only = 1
+Running test_BE2_export_periodic_long_run_summary ... PASS
+  long_run_summary_exists = 1
+  long_run_diagnostics_exists = 1
+  stress_matrix_summary_exists = 1
+  pressure_diagnostic_only = 1
+  saved_heavy_blocks = 0
+Running test_BE2_export_periodic_medium_grid_summary ... PASS
+  combined_csv_exists = 1
+  combined_md_exists = 1
+  pressure_diagnostic_only = 1
+  saved_heavy_blocks = 0
+Running test_BE2_export_periodic_n32_and_longrun_summary ... PASS
+  combined_csv_exists = 1
+  combined_md_exists = 1
+  pressure_diagnostic_only = 1
+  saved_heavy_blocks = 0
+Running test_BE2_export_periodic_run_history ... PASS
+  history_rows = 4
+  history_csv_exists = 1
+  history_md_exists = 1
+  run_info_md_exists = 1
+  pressure_diagnostic_only = 1
+Running test_BE2_first_order_startup_state ... PASS
+  q_prev_shift_inf = 0
+  v_prev_shift_inf = 0
+  q_min_lambda = -0.02288532616346023
+  q_distance_to_lower = 0.3104480071698731
+  div_after_projection = 8.963527090674658e-09
+  pressure_mean = 9.094947017729282e-13
+  residual_reduction_ratio = 2.912066714199066e-09
+  success = 1
+Running test_BE2_forced_jvp_operator_experiment ... PASS
+  R_base_inf = 0
+  J_apply_inf = 0
+  exact_R_base_norm = 0
+  perturbed_R_base_norm = 1.051796797666353e-07
+Running test_BE2_forced_manufactured_accuracy_experiment ... PASS
+  dt_list = [0.001 0.0005 0.00025]
+  q_errors = [4.5834086e-19 1.7378411e-19 3.1987288e-19]
+  v_errors = [4.3288808e-18 4.7643335e-18 4.3223622e-18]
+  vtilde_errors = [4.0132298e-18 4.4792272e-18 4.0061867e-18]
+  p_zero_mean_errors = [5.8418808e-15 1.1681054e-14 2.3389507e-14]
+  gradp_errors = [4.7504863e-15 9.5048678e-15 1.9029284e-14]
+  q_orders = [1.3991247 -0.88020246]
+  v_orders = [-0.13828032 0.14045444]
+  vtilde_orders = [-0.15848607 0.16102017]
+  is_informative = 0
+  is_roundoff_limited = 1
+  max_div_after_projection = 4.849521722064168e-18
+  min_q_distance_to_lower = 0.3253333795732888
+  notes = forced manufactured exact solution recovered to solver/roundoff level; temporal order is not informative
+Running test_BE2_forcing_based_coupled_design_stub ... PASS
+  status = design_stub_only
+  production_runner = 0
+  modifies_residual_formula = 0
+  required_forcing_field_count = 2
+  required_step_count = 9
+  non_goal_count = 4
+Running test_BE2_full_be2_forcing_term_diagnostics ... PASS
+  t_mid = 0.1005
+  Q_t_norm = 0.003231943144984582
+  Q_advection_norm = 1.658607376770322e-05
+  M_mu_plus_norm = 0.02607972348227099
+  M_mu_minus_norm = 0.00386782933233146
+  kappaN_norm = 0.08744567281904073
+  f_Q_norm = 0.06511936690653281
+  rho_v_t_norm = 0.1272298654119885
+  v_advection_norm = 2.870571273356008e-18
+  pressure_grad_norm = 0.02404446392319581
+  divN_mu_plus_norm = 0.007112060910092747
+  divN_mu_minus_norm = 0.001053249991544589
+  viscous_norm = 0.4688970939381432
+  divKM4_norm = 0.01094093065148344
+  gradQ_mu_plus_norm = 2.367250337365467e-08
+  gradQ_mu_minus_norm = 2.148479235704266e-22
+  f_v_norm = 0.4384739828850008
+  projection_count = 0
+  max_projection_correction = 0
+  q_min_distance_to_lower = 0.3326763729294082
+  div_v_exact_l2 = 4.223858393125677e-18
+  pressure_mean = -1.014344469637291e-20
+  ops_size = [4 4]
+Running test_BE2_full_continuous_forced_accuracy_experiment ... PASS
+  model = full_be2_continuous_forced
+  dt_list = [0.001 0.0005 0.00025]
+  T = 0.002
+  startup_mode = exact_history
+  q_errors = [7.7107953e-12 1.9453648e-12 5.1621685e-13]
+  v_errors = [4.6152081e-11 1.1537933e-11 2.8845074e-12]
+  vtilde_errors = [5.8154301e-11 1.2354714e-11 2.9368244e-12]
+  p_zero_mean_errors = [4.2291166e-10 1.0623664e-10 3.6697504e-11]
+  gradp_errors = [4.2290636e-10 1.0606163e-10 3.2845236e-11]
+  combined_qv_errors = [4.6791783e-11 1.1700784e-11 2.9303349e-12]
+  q_orders = [1.986839 1.9139916]
+  v_orders = [2.0000109 1.999988]
+  vtilde_orders = [2.2348242 2.0727327]
+  combined_qv_orders = [1.99965 1.9974678]
+  is_informative = 1
+  max_div_after_projection = 2.169543523649919e-14
+  min_q_distance_to_lower = 0.3326666667268139
+  max_qbar_projection_count = 0
+  notes = full BE2 continuous-forced manufactured smoke shows promising q/v order; this is not a production-grade validation
+Running test_BE2_full_continuous_forced_jvp_operator ... PASS
+  R_base_inf = 0
+  J_direct_relative_error = 0
+  J_audit_relative_error = 9.962414731552021e-11
+  R_base_norm = 1.053382053110246e-07
+  used_analytic_jvp = 1
+Running test_BE2_full_parameter_startup_one_step_L2_audit ... PASS
+  dt_list = [0.001 0.0005 0.00025]
+  q_l2_errors = [6.9910216e-10 1.757252e-10 4.4052857e-11]
+  v_l2_errors = [4.1202541e-08 1.0312134e-08 2.5794698e-09]
+  vtilde_l2_errors = [4.1203037e-08 1.0312213e-08 2.579487e-09]
+  combined_qv_l2_errors = [4.1208471e-08 1.0313631e-08 2.5798459e-09]
+  q_l2_orders = [1.9921822 1.9960136]
+  v_l2_orders = [1.9983904 1.9991964]
+  vtilde_l2_orders = [1.9983967 1.999198]
+  combined_qv_l2_orders = [1.9983886 1.9991955]
+  max_div_after_projection = 3.060917907180631e-14
+  min_q_distance_to_lower = 0.3326666667868896
+  conclusion = full_parameter_startup_L2_second_order
+Running test_BE2_gmres_jvp_operator_smoke ... PASS
+  flag = 0
+  relres = 1.649873819912965e-06
+  iter = [1 2]
+  resvec_initial = 0.05196063015114649
+  resvec_final = 8.572848335212865e-08
+  resvec_reduction_ratio = 1.649873819904724e-06
+  linear_residual_relative = 1.649873819912965e-06
+  correction_norm = 0.04521131516693586
+Running test_BE2_gmres_solve_jvp_correction ... PASS
+  flag = 0
+  relres = 6.246410029176506e-09
+  iter = [1 3]
+  linear_residual_ratio = 6.246410029176506e-09
+  deltaU_norm = 0.04521131516774358
+  used_analytic_jvp = 1
+Running test_BE2_gradQ_dot_mu_periodic ... PASS
+  constant_q_inf = 0
+  zero_mu_inf = 0
+  simple_weighted_relative_error = 9.402193375441443e-16
+  third_component_inf = 0
+  real_field_norm = 0.004772253136622153
+Running test_BE2_initial_guess_second_order ... PASS
+  vector_length = 128
+  q_guess_norm = 2.15
+  v_guess_norm = 0.1545758166438877
+  q_admissible = 1
+  input_mutation_inf = 0
+Running test_BE2_jvp_Iplus_periodic ... PASS
+  nq = [2 3 5]
+  wrapper_relative_errors = [0 0 0]
+  fd_relative_errors = [2.0624712e-10 2.0521196e-10 1.4191092e-10]
+  max_wrapper_relative_error = 0
+  max_fd_relative_error = 2.06247124824129e-10
+  fd_epsilon = 1e-06
+Running test_BE2_jvp_Q_residual_frozen_context ... PASS
+  only_dq_relative_error = 6.323497192354534e-12
+  only_dv_relative_error = 3.622588422379361e-12
+  mixed_relative_error = 7.07023519686819e-12
+  fd_epsilon = 1e-06
+Running test_BE2_jvp_coupled_frozen_context ... PASS
+  fixture_relative_error = 2.290900201124905e-12
+  recomputed_relative_error = 2.29114841802372e-12
+  selected_eps = 1e-05
+  selected_eps_index = 3
+  JdU_norm = 1.107347496555859
+  JRQ_norm = 0.5479693766921095
+  JRv_norm = 0.9622619395654122
+Running test_BE2_jvp_momentum_residual_frozen_context ... PASS
+  only_dq_relative_error = 1.301339582153818e-11
+  only_dv_relative_error = 1.998345993584175e-11
+  mixed_relative_error = 2.130312890532994e-11
+  fd_epsilon = 1e-06
+Running test_BE2_jvp_no_production_fd ... PASS
+  production_forbidden_hit_count = 0
+  utility_contains_audit_difference = 1
+  test_contains_audit_difference = 1
+Running test_BE2_jvp_operator_linearity ... PASS
+  linearity_relative_error = 1.957073442196589e-16
+  a = 0.37
+  b = -1.21
+  J_combined_norm = 1.492949597158527
+  J_linear_combo_norm = 1.492949597158527
+Running test_BE2_jvp_operator_matches_direct ... PASS
+  jvp_relative_error = 0
+  R_base_relative_error = 0
+  R_base_norm = 0.05196063015114649
+  operator_size = [128 128]
+Running test_BE2_jvp_operator_no_fd_matvec ... PASS
+  jvp_forbidden_hit_count = 0
+  forbidden_solver_file_count = 0
+Running test_BE2_jvp_projection_stress_fixture ... PASS
+  projection_count = 16
+  max_projection_correction = 0.18
+  qbar_after_error = 0
+  qbar_proj_minus_raw_inf = 0.27
+  fd_relative_error = 1.168147484091151e-09
+  JdU_norm = 1.312646847381744
+  q_base_norm = 0.1146883385694137
+  v_base_norm = 0.2756095003398217
+Running test_BE2_jvp_step1_full_parameter_periodic ... PASS
+  jvp_relative_error = 2.669846050712986e-11
+  jvp_norm = 0.01624455784225783
+  used_analytic_jvp = 1
+Running test_BE2_jvp_zero_velocity_fixture ... PASS
+  Q_only_dq_velocity_terms_inf = 0
+  V_only_dq_velocity_terms_inf = 0
+  V_only_dq_divN_norm = 1.417826657334
+  V_only_dq_gradQ_norm = 0.01681765663011
+  mixed_fd_relative_error = 7.74736922291003e-12
+  mixed_Jadv_norm = 0
+Running test_BE2_kappaTN_projection_periodic ... PASS
+  constant_error = 0
+  simple_relative_error = 8.578334754043849e-17
+  real_closure_norm = 19.29277904043643
+  real_closure_projection_count = 0
+Running test_BE2_kappa_from_v_periodic ... PASS
+  constant_error = 0
+  row_relative_errors = [0 0 0]
+  third_column_error = 0
+  v3_dx_norm = 67.88225099390857
+  v3_dy_norm = 45.25483399593904
+Running test_BE2_l2_order_acceptance_check ... PASS
+  second_order_pass = 1
+  first_order_pass = 0
+  nonmonotone_pass = 0
+  pressure_diagnostic_only = 1
+  second_reason = primary_q_v_combined_L2_orders_pass
+  first_reason = primary_L2_order_below_acceptance_bound
+  nonmonotone_reason = primary_errors_not_monotone_decreasing
+Running test_BE2_l2_verification_case_family ... PASS
+  case_count = 3
+  case_names = case_01_small_amplitude_q_dominated,case_02_velocity_dominated,case_03_mixed_qv_coupled
+  min_q_distance_to_lower = 0.332
+  max_div_v_l2 = 4.286263797015736e-18
+  max_abs_pressure_mean = 0
+  max_qbar_projection_count = 0
+  all_forcing_finite = 1
+Running test_BE2_l2_verification_reproducibility_bundle ... PASS
+  path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_bundle/l2_verification_reproducibility_round35.md
+  markdown_summary_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_bundle/l2_verification_summary_round35.md
+  plot_csv_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_bundle/l2_verification_plot_data.csv
+  manual_n31_script = /Users/haixin/Desktop/project_root/be2_periodic/examples/run_BE2_L2_verification_n31.m
+  no_production_runner = 1
+Running test_BE2_line_search_admissible_qfield ... PASS
+  alpha_admissible = 1
+  alpha_backtracked = 0.5
+  backtrack_iterations = 2
+  failed_success_flag = 0
+  failed_alpha = 9.094947017729282e-13
+  line_error = 0
+Running test_BE2_load_periodic_run_lightweight ... PASS
+  saved_state_count = 4
+  history_length = 4
+  has_restart_history = 1
+  has_heavy_closure_blocks = 0
+Running test_BE2_make_full_forced_exact_history ... PASS
+  startup_mode = exact_history
+  q_cur_distance_to_lower = 0.3326666666666667
+  qbar_projection_count = 0
+  div_v_cur_l2 = 4.286263797015736e-18
+  pressure_mean_cur = 0
+Running test_BE2_make_l2_verification_latex_tables ... PASS
+  primary_orders_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_latex/l2_verification_primary_orders_table.tex
+  acceptance_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_latex/l2_verification_acceptance_table.tex
+  pressure_diagnostics_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_latex/l2_verification_pressure_diagnostics_table.tex
+  pressure_diagnostic_only = 1
+Running test_BE2_make_l2_verification_markdown_report ... PASS
+  path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_markdown/l2_verification_summary_round35.md
+  bytes = 4571
+  pressure_diagnostic_only = 1
+  no_production_claim = 1
+Running test_BE2_make_l2_verification_plot_data ... PASS
+  rows = 9
+  csv_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_plot_data/l2_verification_plot_data.csv
+  mat_path = /private/var/folders/kc/vn_6ml81361c6wzft6qc21gm0000gn/T/be2_round35_plot_data/l2_verification_plot_data.mat
+  pressure_excluded = 1
+Running test_BE2_make_periodic_initial_state ... PASS
+  case_count = 3
+  min_q_margin = 0.3098241407085389
+  max_initial_divergence = 0
+Running test_BE2_make_periodic_solver_options ... PASS
+  required_field_count = 21
+  num_steps = 4
+  production_candidate = 1
+  production_validated = 0
+  uses_finite_difference_jvp = 0
+Running test_BE2_make_startup_history_from_step1 ... PASS
+  startup_final_residual_norm = 7.069548519859261e-14
+  startup_div_after_projection = 8.457093067546549e-09
+  step2_initial_residual_norm = 0.2566829779762796
+  step2_final_residual_norm = 5.104551752182397e-17
+  step2_residual_reduction_ratio = 1.98866001650258e-16
+  step2_div_after_projection = 4.283907544828559e-09
+  step2_q_admissible = 1
+Running test_BE2_manufactured_qv_solution ... PASS
+  q_min_lambda = -0.006727422391566728
+  q_max_lambda = 0.006727422391566728
+  q_distance_to_lower = 0.3266059109417666
+  q_distance_to_upper = 0.6599392442750999
+  div_v_l2 = 1.79019096395377e-17
+  pressure_mean = 2.03287907341032e-20
+Running test_BE2_manufactured_qv_time_derivatives ... PASS
+  q_t_relative_error = 4.897752405471315e-12
+  v_t_relative_error = 3.598522847036554e-11
+  p_t_relative_error = 1.64219744849831e-12
+  q_distance_to_lower = 0.3258377378672535
+  div_v_l2 = 9.8612308787926e-18
+Running test_BE2_manufactured_velocity_solution ... PASS
+  div_v_l2 = 4.696494067505944e-17
+  pressure_mean = 3.842040080944468e-20
+  gradp_spectral_inf_error = 6.245004513516506e-17
+  v_norm = 0.6557734300884058
+  p_norm = 0.2353345743985097
+Running test_BE2_momentum_residual_coefficient_audit ... PASS
+  checked_required_pattern_count = 15
+  missing_required_pattern_count = 0
+  checked_helper_file_count = 6
+  missing_helper_file_count = 0
+  km4_half_factor_present = 1
+  viscous_midpoint_eta_split_present = 1
+Running test_BE2_mu_wrappers ... PASS
+  max_abs_mu_plus = 0.7121816197855071
+  max_abs_mu_minus = 0.1009359486666667
+  packed_plus_relative_error = 0
+  packed_minus_relative_error = 0
+  constant_mu_plus_relative_error = 0
+  constant_mu_minus_relative_error = 0
+Running test_BE2_newton_diagnostics_no_fd_or_stepper ... PASS
+  forbidden_pattern_hit_count = 0
+  forbidden_file_count = 0
+  scaling_uses_analytic_operator = 1
+Running test_BE2_newton_projection_stress_diagnostics_fixture ... PASS
+  fixture_bytes = 1304
+  initial_residual_norm = 4.729539653669176
+  final_residual_norm = 1.311579526322735
+  residual_reduction_ratio = 0.277316530226195
+  iterations = 3
+  converged = 0
+  reason = max_iter_reached
+  alpha_history = [0.5;0.5;0.0625]
+  gmres_relres = [2.8666466e-07;1.6758631e-08;9.2499736e-07]
+  q_min_distance_to_lower_final = 0.0005941516307281236
+  q_min_distance_to_upper_final = 0.06273048965545136
+  qbar_raw_mutation_inf = 0
+Running test_BE2_newton_proposal_no_fd_matvec ... PASS
+  forbidden_pattern_hit_count = 0
+  forbidden_solver_file_count = 0
+  gmres_uses_op_apply = 1
+  proposal_uses_jvp_operator = 1
+Running test_BE2_newton_proposal_once_smoke ... PASS
+  accepted = 1
+  base_residual_norm = 1.240443922852574e-05
+  trial_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  alpha = 1
+  num_backtracks = 0
+  linear_residual_reduction_ratio = 2.857607580514005e-09
+  q_min_lambda = -0.02294973041960676
+  q_max_lambda = 0.01997956062450655
+Running test_BE2_newton_proposal_projection_stress ... PASS
+  accepted = 1
+  reason = accepted
+  alpha = 0.5
+  num_backtracks = 1
+  base_residual_norm = 4.729539653669176
+  trial_residual_norm = 2.767543007268283
+  residual_reduction_ratio = 0.5851611805646293
+  projection_count = 16
+  max_projection_correction = 0.18
+  qbar_raw_mutation_inf = 0
+  qbar_proj_minus_raw_inf = 0.27
+  q_min_lambda = -0.2427837692671402
+  q_max_lambda = 0.3955488909683196
+Running test_BE2_newton_smoke_diagnostics_fixture ... PASS
+  fixture_bytes = 1178
+  initial_residual_norm = 1.240443922852574e-05
+  final_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  iterations = 1
+  converged = 1
+  gmres_relres = 2.857607580514005e-09
+  q_min_distance_to_lower_final = 0.3103836029137266
+  q_min_distance_to_upper_final = 0.6466871060421601
+Running test_BE2_newton_smoke_monitor ... PASS
+  num_records = 2
+  iterations = 1
+  initial_residual_norm = 1.240443922852574e-05
+  final_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  alpha_history = 1
+  q_min_lambda_history = [-0.022951833;-0.02294973]
+  q_max_lambda_history = [0.019981418;0.019979561]
+  input_mutation_inf = 0
+Running test_BE2_newton_smoke_no_fd_matvec ... PASS
+  forbidden_pattern_hit_count = 0
+  forbidden_file_count = 0
+  smoke_uses_one_shot_proposal = 1
+  gmres_uses_op_apply = 1
+Running test_BE2_newton_smoke_projection_stress ... PASS
+  converged = 0
+  iterations = 3
+  reason = max_iter_reached
+  initial_residual_norm = 4.729539653669176
+  final_residual_norm = 1.311579526322735
+  residual_reduction_ratio = 0.277316530226195
+  residual_norms = [4.7295397;2.767543;1.4177471;1.3115795]
+  alpha_history = [0.5;0.5;0.0625]
+  gmres_flags = [0;0;0]
+  gmres_relres = [2.8666466e-07;1.6758631e-08;9.2499736e-07]
+  projection_count = 16
+  max_projection_correction = 0.18
+  qbar_raw_mutation_inf = 0
+  qbar_proj_minus_raw_inf = 0.27
+  q_min_lambda = -0.3327391817026052
+  q_max_lambda = 0.6039361770112153
+Running test_BE2_newton_smoke_solve_convergence ... PASS
+  converged = 1
+  iterations = 1
+  reason = residual_tolerance
+  initial_residual_norm = 1.240443922852574e-05
+  final_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  residual_norms = [1.2404439e-05;3.5119461e-14]
+  alpha_history = 1
+  gmres_relres = 2.857607580514005e-09
+  q_min_lambda = -0.02294973041960676
+  q_max_lambda = 0.01997956062450655
+Running test_BE2_newton_smoke_solve_full_continuous_forced ... PASS
+  initial_residual_norm = 1.053562487363341e-07
+  final_residual_norm = 4.412887757798419e-17
+  residual_reduction_ratio = 4.188539180853115e-10
+  iterations = 1
+  reason = residual_tolerance
+  used_analytic_jvp = 1
+  q_distance_to_lower = 0.3326666676261085
+Running test_BE2_newton_smoke_step_fixtures_unchanged ... PASS
+  fixture_count = 6
+  regression_relative_error = 8.907299883171683e-18
+  operator_direct_jvp_error = 0
+Running test_BE2_newton_smoke_step_no_fd_no_production ... PASS
+  forbidden_pattern_hit_count = 0
+  forbidden_file_count = 0
+  legendre_derivative_hit_count = 0
+  smoke_stepper_marked_smoke = 1
+  gmres_uses_op_apply = 1
+Running test_BE2_newton_smoke_step_projection ... PASS
+  div_before_projection = 0.2341300411595576
+  div_after_projection = 7.880413756961026e-09
+  div_reduction_ratio = 7.880413756961026e-09
+  v3_change_norm = 0
+  pressure_mean = 4.263256414560601e-13
+  proj_info_v3_change_norm = 0
+Running test_BE2_newton_smoke_step_state_shift ... PASS
+  qprev_shift_inf = 0
+  vprev_shift_inf = 0
+  vcur_projection_inf = 0
+  pcur_projection_inf = 0
+  input_mutation_inf = 0
+  q_cur_norm = 0.1144009792705385
+  v_cur_norm = 0.09267156049593814
+Running test_BE2_newton_step_summary_fixture ... PASS
+  fixture_bytes = 1194
+  initial_residual_norm = 1.240443922852574e-05
+  final_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  newton_iterations = 1
+  gmres_relres = 2.857607580514005e-09
+  div_reduction_ratio = 7.880413756961026e-09
+  pressure_mean = 4.263256414560601e-13
+  q_distance_to_lower = 0.3103836029137266
+  state_shift_ok = 1
+Running test_BE2_ntime_doubling_self_convergence_smoke ... PASS
+  Nx = 4
+  Ny = 4
+  T = 4e-05
+  ntime_list = [2 4 8 16]
+  dt_list = [2e-05 1e-05 5e-06 2.5e-06]
+  q_diffs = [7.1798107e-08 3.5901804e-08 1.7951604e-08]
+  v_diffs = [2.3939352e-08 1.1954496e-08 5.9690048e-09]
+  vtilde_diffs = [3.7857012e-07 1.8939455e-07 9.4693939e-08]
+  combined_qv_diffs = [7.5683953e-08 3.7839787e-08 1.8917958e-08]
+  q_orders = [0.99988947 0.99994356]
+  v_orders = [1.0018308 1.001991]
+  vtilde_orders = [0.9991657 1.0000509]
+  combined_qv_orders = [1.0000835 1.0001476]
+  q_margin_min = 0.3104542565312994
+  max_div_after_projection = 9.763648663627912e-09
+  conclusion = velocity_below_second_order_in_self_convergence
+Running test_BE2_ntime_doubling_startup_isolation ... PASS
+  ntime_list = [2 4 8 16]
+  q_orders size = [2 2]
+  v_orders size = [2 2]
+  vtilde_orders size = [2 2]
+  combined_qv_orders size = [2 2]
+  startup_error_orders:
+    q_l2 = [0.99040959 0.9951877]
+    v_l2 = [0.99858435 0.99929485]
+    vtilde_l2 = [0.99858357 0.99929445]
+    combined_qv_l2 = [0.99840406 0.99920352]
+  conclusion = exact_history_recovers_second_order_but_fft_startup_first_order
+Running test_BE2_ntime_doubling_with_full_parameter_startup_smoke ... PASS
+  ntime_list = [2 4 8 16]
+  q_l2_diffs = [3.7302066e-08 1.8652366e-08 9.3265459e-09]
+  v_l2_diffs = [1.7497079e-08 8.7284e-09 4.3534216e-09]
+  vtilde_l2_diffs = [4.2163829e-07 2.1093177e-07 1.054625e-07]
+  combined_qv_l2_diffs = [4.1201844e-08 2.0593584e-08 1.0292557e-08]
+  q_l2_orders = [0.99989693 0.99994384]
+  v_l2_orders = [1.0033249 1.0035675]
+  vtilde_l2_orders = [0.99922947 1.0000463]
+  combined_qv_l2_orders = [1.0005139 1.0005935]
+  conclusion = qv_L2_still_first_order_startup_not_only_issue
+Running test_BE2_operator_scaling_diagnostics ... PASS
+  n = 128
+  sample_count = 3
+  R_base_norm = 0.05196063015114649
+  estimated_operator_norm = 1.150125124495555
+  estimated_min_response = 1.000443576168592
+  estimated_condition_indicator = 1.149615182597503
+  q_to_q_response_norm = 1.000443566270387
+  q_to_v_response_norm = 0.0001407309192306417
+  v_to_q_response_norm = 1.389880920231095e-05
+  v_to_v_response_norm = 1.150125124411574
+  operator_mutation_inf = 0
+Running test_BE2_per_step_velocity_history ... PASS
+  num_steps = 2
+  max_div_vtilde = 0.1283046659731747
+  max_div_vprojected = 2.445103696775255e-09
+  min_q_margin = 0.3104437052703394
+  max_projection_correction_norm = 0.07382942639149666
+  has_heavy_closure_blocks = 0
+Running test_BE2_periodic_closure_newton_stress_suite ... PASS
+  case_count = 4
+  conclusion = bounded_stress_suite_passed
+  max_closure_iter = 12
+  max_closure_grad_norm = 8.748478287730134e-07
+  closure_reset_count = 89
+  closure_line_search_failure_count = 0
+  min_q_margin = 0.09639730366722291
+  max_div_after_projection = 7.25737825230621e-07
+Running test_BE2_periodic_compact_parameter_sweep ... PASS
+  case_count = 7
+  conclusion = compact_parameter_sweep_passed
+  max_div_after_projection = 3.108805247727527e-07
+  min_q_margin = 0.3095963711587708
+  max_closure_iter = 8
+  max_closure_grad_norm = 8.389195913223367e-07
+  runtime_total = 3.01969025
+Running test_BE2_periodic_cross_grid_diagnostics_summary ... PASS
+  conclusion = cross_grid_diagnostics_stable_in_bounded_runs
+  cap_conclusion = n16_or_n32_runtime_cap_reached
+  grid_count = 3
+  production_validated = 0
+Running test_BE2_periodic_derivatives ... PASS
+  dx_relative_error = 1.584950336708697e-15
+  dy_relative_error = 2.200945392790391e-15
+  laplacian_relative_error = 5.694323296773222e-15
+  paged_relative_error = 5.694323296773222e-15
+Running test_BE2_periodic_hotspot_recommendations ... PASS
+  recommendation_count = 12
+  forbidden_recommendations_detected = 0
+  next_round_candidate = profile analytic JVP apply and GMRES matvec allocation
+Running test_BE2_periodic_long_run_diagnostics_summary ... PASS
+  step_count = 4
+  min_q_margin = 0.3094809798467701
+  max_div_after_projection = 1.564198416109481e-07
+  max_newton_iterations = 2
+  max_gmres_iterations = 8
+  max_closure_iter = 8
+  monotone_time = 1
+  all_finite = 1
+Running test_BE2_periodic_multi_restart_chain_test ... PASS
+  success = 1
+  reason = multi_restart_chain_passed
+  num_segments = 3
+  q_l2 = 0
+  v_l2 = 0
+  combined_qv_l2 = 0
+  p_zero_mean_l2 = 0
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.3091316465642662
+Running test_BE2_periodic_multi_round_status_from_artifacts ... PASS
+  source_file_count = 2
+  success_count = 1
+  n4_status = passed
+  n32_status = not_found
+  production_validated = 0
+Running test_BE2_periodic_poisson_solve ... PASS
+  relative_poisson_error = 1.147165261589171e-15
+  sign_error_for_negative_solution = 2
+  mean_phi_numeric = 9.486769009248164e-19
+  poisson_residual_rel = 2.601535947533119e-15
+Running test_BE2_periodic_production_candidate_evidence_archive ... PASS
+  markdown_exists = 1
+  mat_exists = 1
+  l2_verification_status = available
+  n32_status = completed
+  production_validated = 0
+Running test_BE2_periodic_profiled_step_wrapper ... PASS
+  success = 1
+  step_total = 1.485989041666667
+  inner_solver_total = 1.485989041666667
+  q_margin_min = 0.309596382084919
+  used_analytic_jvp = 1
+Running test_BE2_periodic_progress_logger ... PASS
+  progress_enabled = 1
+  progress_stride = 3
+  runtime_cap_reached = 1
+  record_field_count = 10
+  changes_solver_state = 0
+Running test_BE2_periodic_restart_equivalence ... PASS
+  q_l2 = 0
+  v_l2 = 0
+  combined_qv_l2 = 0
+  p_zero_mean_l2 = 0
+  final_step_full = 6
+  final_step_restart = 6
+  success = 1
+  reason = restart_equivalence_passed
+Running test_BE2_periodic_robustness_report_summary ... PASS
+  report_exists = 1
+  chain_success = 1
+  sweep_conclusion = compact_parameter_sweep_passed
+  stress_conclusion = bounded_stress_suite_passed
+  production_validated = 0
+Running test_BE2_periodic_round43_evidence_update ... PASS
+  markdown_exists = 1
+  n16_status = completed
+  n32_extended_status = completed
+  production_validated = 0
+Running test_BE2_periodic_runtime_profile_summary ... PASS
+  total_runtime = 0.66825875
+  runtime_per_step = 0.334129375
+  max_runtime_step = 0.5655930833333334
+  mean_newton_iterations = 2
+  max_newton_iterations = 2
+  mean_gmres_iterations = 8
+  max_gmres_iterations = 8
+  mean_closure_iter = 8
+  max_closure_iter = 8
+  max_closure_grad_norm = 8.385219042753905e-07
+  closure_failure_count = 0
+  newton_failure_count = 0
+  suite_total_runtime = 3
+Running test_BE2_periodic_runtime_scaling_report ... PASS
+  grid_levels = [8 16 32]
+  runtime_ratio = [1 3.8571429 13.357143]
+  hotspot_rank = gcgmlrroiesdsu__rrieut_neptroiaimtneit_owgnirsso ew _t ch a  l  l  s 
+  conclusion = runtime_scaling_indicates_gmres_hotspot
+Running test_BE2_periodic_runtime_timer ... PASS
+  startup_total = 0.02243995833333333
+  gmres_total = 0.01
+  stage_count = 13
+  state_unchanged = 1
+Running test_BE2_periodic_saved_n32_trend_reader ... PASS
+  source_file_count = 3
+  run_count = 2
+  conclusion = n32_saved_trends_stable
+  missing_conclusion = n32_saved_trends_incomplete
+Running test_BE2_periodic_solver_diagnostics ... PASS
+  history_length = 2
+  max_div_after_projection = 1e-08
+  min_q_margin = 0.29
+  closure_failure_count = 1
+Running test_BE2_periodic_solver_failure_policy ... PASS
+  invalid_reason = q_inadmissible_initial_state
+  newton_reason = startup_failure:max_iter_reached
+  closure_reason = closure_failure:BE2_step_periodic_second_order:ForcedClosureFailure
+  newton_failure_count = 1
+  closure_completed_steps = 2
+Running test_BE2_periodic_solver_maturity_summary ... PASS
+  component_periodic_runner = production_candidate
+  component_restart = bounded_smoke
+  component_dirichlet = not_implemented
+  production_validated = 0
+  report_exists = 1
+Running test_BE2_periodic_solver_status_summary ... PASS
+  periodic_solver_status = production_candidate_periodic_solver
+  production_validated = 0
+  n16 = passed
+  report_exists = 1
+Running test_BE2_periodic_status_from_saved_results ... PASS
+  source_file_count = 4
+  success_count = 1
+  failure_count = 0
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.309596382084919
+  report_exists = 1
+Running test_BE2_periodic_stress_matrix_validation ... PASS
+  case_count = 8
+  conclusion = bounded_stress_matrix_passed
+  max_div_after_projection = 7.25737825230621e-07
+  min_q_margin = 0.09639730366722291
+  max_closure_iter = 12
+  max_closure_grad_norm = 8.389195913223367e-07
+  closure_reset_count = 155
+  runtime_total = 12.14331616666667
+Running test_BE2_picard_newton_step_comparison ... PASS
+  fixture_bytes = 1312
+  picard_initial_residual_norm = 1.240443922852574e-05
+  picard_final_residual_norm = 2.08094377267221e-06
+  picard_reduction_ratio = 0.1677579884374611
+  picard_iterations = 8
+  newton_initial_residual_norm = 1.240443922852574e-05
+  newton_final_residual_norm = 3.511946059349733e-14
+  newton_reduction_ratio = 2.831200987525114e-09
+  newton_iterations = 1
+  newton_gmres_relres = 2.857607580514005e-09
+  newton_better_residual = 1
+  both_projected_div_small = 1
+  both_q_admissible = 1
+  picard_reason = max_iter_reached
+  newton_reason = residual_tolerance
+Running test_BE2_picard_smoke_diagnostics_fixture ... PASS
+  max_diagnostic_error = 2.775557561562891e-17
+  initial_residual_norm = 1.356384725191307e-05
+  final_residual_norm = 8.998388855352588e-06
+  residual_reduction_ratio = 0.6634097751346648
+  iterations = 8
+  converged = 0
+  min_alpha = 1
+  q_min_lambda_final = -0.02295112503274673
+  q_max_lambda_final = 0.01998079296178212
+  div_reduction_ratio = 1.137242035101632e-08
+  pressure_mean = 4.547473508864641e-13
+Running test_BE2_picard_smoke_residual_decrease ... PASS
+  converged = 0
+  iterations = 8
+  initial_residual_norm = 1.356384725191307e-05
+  final_residual_norm = 8.998388855352588e-06
+  residual_reduction_ratio = 0.6634097751346648
+  min_alpha = 1
+  q_min_lambda = -0.02295112503274673
+  q_max_lambda = 0.01998079296178212
+  reason = max_iter_reached
+Running test_BE2_pressure_correction_accuracy_experiment ... PASS
+  dt_list = [0.01 0.005 0.0025 0.00125]
+  v_l2_errors = [6.8545765e-18 7.0561292e-18 6.2785025e-18 7.8979882e-18]
+  p_zero_mean_l2_errors = [1.0304563e-15 2.1907526e-15 3.6692405e-15 1.1216945e-14]
+  gradp_l2_errors = [1.8317415e-15 3.6907597e-15 6.6569456e-15 1.6587979e-14]
+  max_div_vprojected_l2 = 6.408121570923383e-17
+  projection_exact_to_roundoff = 1
+  velocity_order_interpretation = non_informative_machine_precision_projection_exact
+Running test_BE2_pressure_correction_manufactured_step ... PASS
+  v_l2 = 6.854576534861306e-18
+  p_zero_mean_l2 = 1.030456317001408e-15
+  gradp_l2 = 1.83174147417341e-15
+  div_vtilde_l2 = 3.631334009527925e-06
+  div_vprojected_l2 = 3.021757169740392e-17
+  pressure_mean = -8.125902051455287e-20
+  v3_change_norm = 0
+Running test_BE2_pressure_error_diagnostics ... PASS
+  constant_zero_mean_l2 = 4.655872569288575e-16
+  constant_gradient_l2 = 8.81149861847482e-17
+  gauge_shift = 3
+  sine_zero_mean_l2 = 0.02121320343559642
+  sine_gradient_l2 = 0.015
+  sine_zero_mean_linf = 0.03000000000000001
+  sine_gradient_linf = 0.03
+Running test_BE2_pressure_gradient_periodic ... PASS
+  constant_gradient_inf = 0
+  analytic_relative_error = 1.165373628912953e-15
+  third_component_inf = 0
+Running test_BE2_pressure_projection_factor_two_audit ... PASS
+  checked_required_pattern_count = 10
+  missing_required_pattern_count = 0
+  factor_two_present = 1
+  div_before_norm = 0.2525042342209881
+  div_after_norm = 4.005859268864198e-17
+  pressure_mean = 2.273736754432321e-13
+  v3_change_norm = 0
+Running test_BE2_production_readiness_no_new_solver ... PASS
+  production_solver_file_count = 0
+  production_stepper_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  round18_doc_count = 5
+  residual_regression_relative_error = 8.907299883171683e-18
+  operator_direct_jvp_error = 0
+Running test_BE2_project_Qfield_qepsilon ... PASS
+  projection_count = 4
+  region_counts = [4 0 0 2 0 0 2]
+  max_correction_inf = 0.3766666666666666
+  mean_correction_inf = 0.1354166666666667
+  max_symmetry_inf = 0
+  max_trace_abs = 2.775557561562891e-17
+  max_lower_bound_error = 0
+  max_upper_bound_error = 0
+Running test_BE2_project_lambda_qepsilon ... PASS
+  epsilon_projection = 0.01
+  region_seen = [1 1 1 1 1 1 1]
+  max_sum_error = 0
+  max_bound_error = 0
+  max_idempotence_error = 0
+  feasible_change_inf = 0
+Running test_BE2_project_status_summary ... PASS
+  num_tests = 252
+  has_residual_fixtures = 1
+  has_jvp_fixtures = 1
+  has_newton_smoke_stepper = 1
+  has_production_stepper = 0
+  has_trajectory_runner = 0
+  has_dirichlet_second_order = 0
+  no_fd_audit_passed = 1
+  no_legacy_modification_claim = 1
+  level1_count = 6
+  level2_count = 5
+  level3_count = 8
+  level4_count = 0
+Running test_BE2_project_velocity_first_order ... PASS
+  first_order_pressure_update_factor = 1
+  first_order_div_after = 3.024593730708204e-17
+  second_order_div_after = 3.024593730708204e-17
+  pressure_factor_difference_norm = 27345.56636824332
+  v3_change_norm = 0
+  pressure_mean = 0
+Running test_BE2_projection_second_order ... PASS
+  general_div_before_norm = 65.65851049178623
+  general_div_after_norm = 1.580744335558628e-13
+  general_div_reduction_ratio = 2.40752390469835e-15
+  general_v3_change_inf = 0
+  pressure_mean = 1.301042606982605e-17
+  poisson_residual_rel = 2.58064209028923e-15
+  divfree_div_before_norm = 1.152362472993488e-13
+  divfree_div_after_norm = 1.404092073218202e-13
+  divfree_velocity_relative_change = 1.924297549831256e-16
+Running test_BE2_q_margin_diagnostics ... PASS
+  near_iso_min_distance_to_lower = 0.3233333333333333
+  lower_close_distance = 0.0005000000000000004
+  upper_close_distance = 0.000500000000000056
+  bad_num_violations = 16
+  stress_min_lambda = -0.3327391817026052
+  stress_max_lambda = 0.6039361770112153
+  stress_min_distance_to_lower = 0.0005941516307281236
+  stress_min_distance_to_upper = 0.06273048965545136
+  stress_is_close_to_boundary = 1
+Running test_BE2_qfield_admissibility ... PASS
+  ok_min_lambda = -0.02
+  ok_max_lambda = 0.02
+  ok_num_violations = 0
+  bad_min_lambda = -0.4
+  bad_max_lambda = 0.7999999999999999
+  bad_num_violations = 16
+  min_eigen_error = 5.551115123125783e-17
+  max_eigen_error = 1.110223024625157e-16
+Running test_BE2_radau01_rule ... PASS
+  max_endpoint_error = 0
+  max_weight_sum_error = 0
+  max_polynomial_error = 6.106226635438361e-16
+  min_weight = 0.04000000000000009
+  polynomial_accuracy_table size = [4 4]
+Running test_BE2_reference_refinement_diagnostics ... PASS
+  dt_ref_values = [1.25e-06 6.25e-07]
+  q_orders_last = [1.5849433 1.2223732]
+  v_orders_last = [1.5853711 1.2228454]
+  v_order_difference = 0.3625257406472133
+  reference_sensitivity_detected = 1
+  notes = velocity order changes with reference refinement; stronger reference may be needed
+Running test_BE2_reference_solution_strategy ... PASS
+  dt_ref = 1.25e-06
+  step_counts = [2 4 8 16]
+  reference_quality = stronger_smoke_reference
+  weak_reference_quality = weak
+  bad_dt_rejected = 1
+Running test_BE2_residual_Q_full_continuous_forced_experiment ... PASS
+  RQ_norm = 3.44257374529757e-11
+  RQ_norm_over_dt = 3.44257374529757e-08
+  RQ_unforced_norm = 6.511934151599658e-05
+  forcing_Q_norm = 6.511936690653281e-05
+  projection_count = 0
+Running test_BE2_residual_Q_second_order_smoke ... PASS
+  residual_norm = 0.007604326170936619
+  qbar_after_error = 0
+  projection_count = 0
+  zero_velocity_term = 0
+  Iplus_degenerate_relative_error = 3.583977494563438e-16
+  left_norm = 0.2704688582051392
+  right_norm = 0.2656030694792685
+Running test_BE2_residual_Q_zero_velocity_terms ... PASS
+  algebra_relative_error = 6.75655028119936e-18
+  zero_velocity_terms_inf = 0
+  residual_norm = 0.004653943549940982
+  manual_norm = 0.004653943549940981
+Running test_BE2_residual_component_norms ... PASS
+  R_norm = 0.1066587477391005
+  RQ_norm = 0.006903763716263885
+  Rv_norm = 0.1064350812271173
+  Q_advection_norm = 0.003189184904164508
+  Q_Iplus_norm = 2.482525968683157
+  Q_kappaN_norm = 0.2857313012035658
+  V_advection_norm = 0.02538025955411093
+  V_pressure_norm = 0.503312506450655
+  V_viscous_norm = 1.415891804565571
+  V_divNmu_norm = 0.138554732728881
+  V_divKM4_norm = 0.1436658644925765
+  V_gradQmu_norm = 0.009416542325699667
+  zero_Q_advection_norm = 0
+  zero_V_advection_norm = 0
+  zero_V_pressure_norm = 0
+  zero_V_viscous_norm = 0
+  zero_V_divKM4_norm = 0
+Running test_BE2_residual_coupled_continuous_forced_experiment ... PASS
+  R_norm = 0.0001186769212267605
+  RQ_norm = 3.84906503617436e-05
+  Rv_norm = 0.0001122616651693388
+  forcing_Q_norm = 3.84906503617436e-05
+  forcing_v_norm = 0.0002624901913232613
+Running test_BE2_residual_coupled_forced_experiment ... PASS
+  algebra_inf = 0
+  forced_norm = 0
+  forcing_norm = 0.0002872818608452981
+  unforced_norm = 0.0002872818608452981
+Running test_BE2_residual_coupled_full_continuous_forced_experiment ... PASS
+  R_norm = 3.099980348677285e-10
+  RQ_norm = 3.44257374529757e-11
+  Rv_norm = 3.08080590467287e-10
+  R_norm_over_dt = 3.099980348677285e-07
+  projection_count = 0
+Running test_BE2_residual_coupled_second_order_smoke ... PASS
+  residual_norm = 0.2173202374115519
+  RQ_norm = 0.006467603440143965
+  Rv_norm = 0.217223975873646
+  projection_count = 0
+  max_projection_correction = 3.469446951953614e-18
+  input_mutation_inf = 0
+  vector_length = 512
+Running test_BE2_residual_coupled_split_consistency ... PASS
+  RQ_split_relative_error = 0
+  Rv_split_relative_error = 0
+  packed_split_relative_error = 0
+  RQ_norm = 0.006467603440143965
+  Rv_norm = 0.217223975873646
+  R_norm = 0.2173202374115519
+Running test_BE2_residual_coupled_zero_velocity_case ... PASS
+  Q_zero_velocity_terms_inf = 0
+  V_zero_velocity_terms_inf = 0
+  manual_packed_relative_error = 0
+  residual_norm = 0.003103633176962624
+Running test_BE2_residual_fixtures_unchanged_after_solver ... PASS
+  fixture_expected_error = 0
+  regression_absolute_error = 3.469446951953614e-18
+  regression_relative_error = 8.907299883171683e-18
+Running test_BE2_residual_momentum_full_continuous_forced_experiment ... PASS
+  Rv_norm = 3.08080590467287e-10
+  Rv_norm_over_dt = 3.08080590467287e-07
+  Rv_unforced_norm = 0.000438473832979068
+  forcing_v_norm = 0.0004384739828850009
+  projection_error = 1.598891601444584e-18
+  projection_count = 0
+Running test_BE2_residual_momentum_second_order_smoke ... PASS
+  residual_norm = 0.217223975873646
+  qbar_after_error = 0
+  projection_count = 0
+  left_norm = 0.7290086588081129
+  right_norm = 0.7269853299422043
+  divN_Iplus_norm = 0.2129757922435414
+  divKM4_new_norm = 0.1158773861395443
+Running test_BE2_residual_momentum_zero_terms ... PASS
+  zero_velocity_terms_inf = 0
+  constant_q_gradQ_terms_inf = 0
+  constant_q_divN_terms_inf = 0
+  constant_q_residual_inf = 0
+  terms_algebra_relative_error = 0
+Running test_BE2_residual_monitor ... PASS
+  num_records = 2
+  initial_residual_norm = 840.9898929238092
+  final_residual_norm = 420.4949464619046
+  min_residual_norm = 420.4949464619046
+  residual_reduction_ratio = 0.5
+  nonfinite_marked = 1
+  input_mutation_inf = 0
+Running test_BE2_residual_parameter_sensitivity ... PASS
+  base_R_norm = 0.1066587477391005
+  dt_relative_change = 0.00109698310958502
+  c_relative_change = 6.584199832886637e-05
+  eta_relative_change = 0.0006705969480405525
+  rho_s_relative_change = 0.02134892565132196
+  zeta_relative_change = 3.4358180600293e-05
+Running test_BE2_residual_projection_stress_fixture ... PASS
+  R_absolute_error = 0
+  R_relative_error = 0
+  RQ_relative_error = 0
+  Rv_relative_error = 0
+  projection_count = 16
+  max_projection_correction = 0.18
+  qbar_raw_error_inf = 0
+  qbar_proj_minus_raw_inf = 0.27
+  qepsilon_admissibility_error = 0
+Running test_BE2_residual_regression_fixture ... PASS
+  R_absolute_error = 3.469446951953614e-18
+  R_relative_error = 8.907299883171683e-18
+  RQ_absolute_error = 3.469446951953614e-18
+  RQ_relative_error = 8.518752476038608e-18
+  Rv_absolute_error = 1.734723475976807e-18
+  Rv_relative_error = 2.602085213965211e-18
+  norm_error = 1.387778780781446e-17
+  projection_count = 0
+  max_projection_correction = 3.469446951953614e-18
+  R_norm = 0.1066587477391005
+  RQ_norm = 0.006903763716263885
+  Rv_norm = 0.1064350812271173
+Running test_BE2_residual_step1_full_parameter_periodic ... PASS
+  normalized_match_inf = 0
+  residual_norm = 0.04535996253160701
+  c = 0.7
+  km4_coeff = 4.2e-06
+  uses_old_closure = 1
+Running test_BE2_residual_step1_periodic_smoke ... PASS
+  residual_norm = 0.04536003766671051
+  jvp_audit_relative_error = 2.428913270097831e-11
+  closure_old_projection_count = 0
+  used_old_q = 1
+  source_is_fft_startup = 1
+Running test_BE2_residual_terms_no_mutation ... PASS
+  input_mutation_inf = 0
+  qbar_raw_error_inf = 0
+  qbar_proj_minus_raw_inf = 0.2599999999999998
+  closure_qbar_proj_error_inf = 0
+  projection_count = 16
+  max_projection_correction = 0.1733333333333332
+Running test_BE2_restart_periodic_case_from_lightweight ... PASS
+  weak_reason = insufficient_history_for_second_order_restart
+  restart_success = 1
+  final_step = 5
+  q_margin_min = 0.3092486139466598
+  div_after_projection = 5.388969208893404e-09
+Running test_BE2_round22_no_production_runner ... PASS
+  checked_new_file_count = 5
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round24_no_production_runner ... PASS
+  checked_new_file_count = 5
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round25_no_production_runner ... PASS
+  checked_new_file_count = 8
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round26_no_production_runner ... PASS
+  checked_new_file_count = 8
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round27_no_production_runner ... PASS
+  checked_new_file_count = 7
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round29_exact_state_residual_scaling_unchanged ... PASS
+  RQ_orders = [2.9999125 2.999958 2.9999173]
+  Rv_orders = [2.999766 2.9998756 2.9999416]
+  R_orders = [2.9997678 2.9998766 2.9999413]
+  R_over_dt_orders = [1.9997678 1.9998766 1.9999413]
+  projection_count = [0 0 0 0]
+  min_q_distance_to_lower = 0.3326763008043946
+  scaling_conclusion = residual_scaling_consistent_with_third_order_local_residual_smoke
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+Running test_BE2_round29_no_production_runner ... PASS
+  checked_new_file_count = 5
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round30_no_production_runner ... PASS
+  checked_new_file_count = 8
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round31_no_production_runner ... PASS
+  checked_new_file_count = 6
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+  manual_example_marked = 1
+Running test_BE2_round32_no_production_runner ... PASS
+  checked_new_file_count = 5
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+  parameterized_startup_file_count = 0
+Running test_BE2_round33_no_production_runner ... PASS
+  checked_new_file_count = 8
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round34_no_production_runner ... PASS
+  checked_new_file_count = 11
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_round35_no_production_runner ... PASS
+  checked_new_file_count = 10
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  legacy_recent_file_count = 0
+Running test_BE2_round36_closure_no_formula_change ... PASS
+  checked_new_file_count = 17
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  legacy_recent_file_count = 0
+Running test_BE2_round37_no_formula_change ... PASS
+  checked_file_count = 14
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_candidate = 1
+  production_validated = 0
+Running test_BE2_round38_no_formula_change ... PASS
+  checked_new_file_count = 14
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round37_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+Running test_BE2_round39_no_formula_change ... PASS
+  checked_new_file_count = 13
+  checked_source_file_count = 5
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round38_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+  forbidden_path_touched = 0
+Running test_BE2_round40_no_formula_change ... PASS
+  checked_new_file_count = 16
+  checked_source_file_count = 12
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round39_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+  forbidden_path_touched = 0
+Running test_BE2_round41_no_formula_change ... PASS
+  checked_new_file_count = 15
+  checked_source_file_count = 7
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round40_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+  forbidden_path_touched = 0
+Running test_BE2_round42_no_formula_change ... PASS
+  checked_new_file_count = 13
+  checked_source_file_count = 6
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round41_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+  forbidden_path_touched = 0
+Running test_BE2_round43_no_formula_change ... PASS
+  checked_new_file_count = 14
+  checked_source_file_count = 6
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round42_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+  forbidden_path_touched = 0
+Running test_BE2_round44_no_formula_change ... PASS
+  checked_new_file_count = 16
+  checked_source_file_count = 8
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  startup_jvp_relative_error = 2.669846050712986e-11
+  round43_production_validated = 0
+  bfgs_same = 1
+  linesearch_same = 1
+  quasi_entropy4_same = 1
+  production_validated = 0
+  forbidden_recommendations_detected = 0
+  forbidden_path_touched = 0
+Running test_BE2_run_full_forced_L2_verification_case ... PASS
+  case_name = case_03_mixed_qv_coupled
+  startup_mode = matched_full_parameter_startup
+  q_l2 = 1.600895472915728e-10
+  v_l2 = 9.162419943621845e-09
+  vtilde_l2 = 9.162490161704354e-09
+  combined_qv_l2 = 9.163818411908398e-09
+  p_zero_mean_l2 = 9.539379264999391e-08
+  gradp_l2 = 9.539379032413264e-08
+  max_div_after_projection = 2.884897215060068e-14
+  q_distance_to_lower = 0.3326666702878894
+  solver_success = 1
+Running test_BE2_run_periodic_bounded_n16_case_smoke ... PASS
+  success = 1
+  conclusion = bounded_n16_smoke_passed
+  num_steps_completed = 2
+  max_div_after_projection = 5.767445880384331e-11
+  min_q_margin = 0.3087962861902919
+  max_closure_iter = 8
+  max_closure_grad_norm = 8.807952656819605e-07
+  runtime_total = 7.509987875
+Running test_BE2_run_periodic_bounded_smoke_suite ... PASS
+  case_count = 3
+  grid_values = [4 8]
+  max_div_after_projection = 3.800380353740062e-07
+  min_q_margin = 0.3086360899243961
+  conclusion = bounded_periodic_smoke_passed
+Running test_BE2_run_periodic_capped_long_smoke ... PASS
+  success = 1
+  conclusion = bounded_long_run_passed
+  num_steps_completed = 4
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.3093650576923559
+  max_closure_iter = 8
+  max_closure_grad_norm = 8.385219042753905e-07
+  progress_record_count = 1
+  cap_reason = runtime_cap_reached
+Running test_BE2_run_periodic_case_smoke ... PASS
+  history_length = 4
+  saved_state_count = 4
+  final_step = 3
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.3094809798467701
+Running test_BE2_run_periodic_extended_bounded_long_case ... PASS
+  conclusion = extended_bounded_long_run_passed
+  num_steps_completed = 3
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.3094809798467701
+  max_closure_iter = 8
+Running test_BE2_run_periodic_n16_bounded_long_case ... PASS
+  status = completed
+  conclusion = n16_bounded_long_run_passed
+  num_steps_completed = 3
+  runtime_per_step = 1.009667222222222
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.3094809798467701
+Running test_BE2_run_periodic_n32_archive_case_smoke ... PASS
+  not_run_status = not_run_manual_only
+  status = completed
+  conclusion = n32_bounded_smoke_completed
+  num_steps_completed = 2
+  max_div_after_projection = 1.564198416109481e-07
+  min_q_margin = 0.309596382084919
+Running test_BE2_run_periodic_n32_capped_extended_case_smoke ... PASS
+  not_run_status = not_run_manual_only
+  status = completed
+  conclusion = n32_capped_extended_completed
+  num_steps_completed = 2
+  runtime_per_step = 0.9059552291666667
+  max_div_after_projection = 1.564198416109481e-07
+Running test_BE2_run_periodic_n32_resumable_long_case_smoke ... PASS
+  not_run_status = not_run_manual_only
+  success = 1
+  conclusion = n32_resumable_long_run_completed
+  total_steps_completed = 4
+  segment_count = 2
+  runtime_per_step = 1.234256208333333
+Running test_BE2_run_periodic_profiled_case ... PASS
+  success = 1
+  conclusion = profiled_case_completed
+  runtime_per_step = 0.8940105416666667
+  step_total = 2.35107325
+  pressure_diagnostic_only = 1
+Running test_BE2_run_short_full_continuous_forced_manufactured ... PASS
+  num_steps = 2
+  final_t = 0.002
+  q_l2 = 7.710795291374972e-12
+  v_l2 = 4.615208138219524e-11
+  vtilde_l2 = 5.815430058936837e-11
+  max_div_after_projection = 2.169543523649919e-14
+  min_q_distance_to_lower = 0.3326666676261085
+  max_qbar_projection_count = 0
+  max_residual_reduction_ratio = 2.952680820463181e-10
+Running test_BE2_scaled_jvp_operator_diagnostic ... PASS
+  apply_relative_error = 0
+  rhs_relative_error = 0
+  deltaU_norm = 1.011114295557717
+  scaled_apply_norm = 1.084588115176504
+  q_scale = 1.072200637339021
+  v_scale = 0.9326612624310611
+Running test_BE2_scaling_diagnostics_no_formula_change ... PASS
+  jvp_mutation_inf = 0
+  residual_mutation_inf = 0
+  qbar_mutation_inf = 0
+  regression_relative_error = 8.907299883171683e-18
+  operator_direct_jvp_error = 0
+  scaled_explicit_linear_residual_ratio = 8.248574973403225e-09
+Running test_BE2_scaling_no_fd_no_stepper ... PASS
+  forbidden_pattern_hit_count = 0
+  forbidden_file_count = 0
+  scaled_operator_uses_analytic_wrapper = 1
+  scaling_compare_uses_stored_residual = 1
+Running test_BE2_shape_conventions ... PASS
+  Nx = 7
+  Ny = 5
+  q_roundtrip_inf = 0
+  full_state_q_roundtrip_inf = 0
+  v_roundtrip_inf = 0
+  qvec_length = 175
+  state_length = 280
+Running test_BE2_short_run_newton_smoke ... PASS
+  steps = 3
+  max_residual_reduction_ratio = 2.831200987525114e-09
+  max_div_reduction_ratio = 7.880413756961026e-09
+  max_abs_pressure_mean = 4.263256414560601e-13
+  min_q_distance_to_lower = 0.3103836029137266
+  any_q_boundary_warning = 0
+  residual_reduction_ratios = [2.831201e-09;8.4031031e-15;8.1067024e-15]
+  div_reduction_ratios = [7.8804138e-09;3.1711866e-09;2.1819612e-09]
+Running test_BE2_short_run_picard_smoke ... PASS
+  steps = 3
+  q_admissible_all = 1
+  max_div_after_projection = 6.299435614663079e-10
+  max_div_reduction_ratio = 2.650769762649088e-09
+  max_residual_reduction_ratio = 0.815371521573246
+  residual_reduction_ratios = [0.81536948 0.81537152 0.81537152]
+Running test_BE2_smoke_production_boundary_audit ... PASS
+  smoke_function_count = 4
+  all_smoke_functions_present = 1
+  all_smoke_functions_named = 1
+  all_smoke_functions_marked = 1
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  dirichlet_second_order_file_count = 0
+  forbidden_matvec_hit_count = 0
+  legendre_derivative_hit_count = 0
+Running test_BE2_smoke_step_comparison_no_fd_no_production ... PASS
+  forbidden_pattern_hit_count = 0
+  forbidden_file_count = 0
+  legendre_derivative_hit_count = 0
+  legacy_recent_file_count = 0
+  comparison_calls_picard_smoke = 1
+  comparison_calls_newton_smoke = 1
+  gmres_uses_op_apply = 1
+Running test_BE2_spatial_contamination_check_smoke ... PASS
+  n_list = [4 6]
+  ntime = 4
+  q_l2 = 0.0001515458059832182
+  v_l2 = 0.0002390277199988487
+  vtilde_l2 = 0.0003553170574467181
+  p_zero_mean_l2 = 77.14860731720692
+  gradp_l2 = 54.31195687750802
+  q_margin_min = 0.3104542930396278
+  max_div_after_projection = 4.882454766321822e-09
+  spatial_contamination_conclusion = need_n63_confirmation
+Running test_BE2_startup_no_formula_change ... PASS
+  startup_file_count = 5
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  dirichlet_second_order_file_count = 0
+  forbidden_matvec_hit_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+  fft_reference_path_exists = 1
+Running test_BE2_startup_one_step_error_audit ... PASS
+  dt_list = [0.001 0.0005 0.00025]
+  parameter_regime = current
+  q_errors = [1.0080097e-05 5.0736643e-06 2.5453082e-06]
+  v_errors = [6.7315094e-05 3.369059e-05 1.6853531e-05]
+  vtilde_errors = [6.7317788e-05 3.3691957e-05 1.6854219e-05]
+  p_zero_mean_errors = [0.00081219918 0.00081783325 0.00082089148]
+  gradp_errors = [0.00081219918 0.00081783325 0.00082089148]
+  q_orders = [0.99040959 0.9951877]
+  v_orders = [0.99858435 0.99929485]
+  parameter_warning_present = 1
+  max_div_after_projection = 6.750373620527708e-14
+  min_q_distance_to_lower = 0.3326682555802399
+  conclusion = startup_parameter_mismatch_suspected
+Running test_BE2_startup_parameter_compatibility_audit ... PASS
+  default_reference_compatible = 1
+  changed_reference_compatible = 0
+  warning_field_count = 4
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+Running test_BE2_startup_pressure_policy ... PASS
+  first_order_factor = 1
+  first_order_error = 0
+  second_order_error = 0
+  policy_difference_norm = 25656.18833731932
+Running test_BE2_startup_transient_diagnostics ... PASS
+  T_list = [2e-05 4e-05]
+  q_orders_last = [1.5849433 1.5849433]
+  v_orders_last = [1.5853711 1.5849003]
+  combined_qv_orders_last = [1.5849859 1.584939]
+  v_order_improvement = -0.0004708290469919163
+  startup_transient_suspected = 0
+  notes = velocity order does not clearly improve with the longer short window
+Running test_BE2_state_error_norms ... PASS
+  self_combined_l2 = 0
+  q_l2 = 0.01
+  v_l2 = 0.02
+  p_constant_offset_l2 = 8.697857236842584e-16
+  patterned_p_l2 = 0.02121320343559643
+  combined_l2 = 0.0223606797749979
+Running test_BE2_state_error_norms_v2 ... PASS
+  q_l2 = 0.01
+  v_l2 = 0.02
+  p_zero_mean_l2 = 7071.067811865475
+  gradp_l2 = 5000
+  combined_qv_l2 = 0.0223606797749979
+  combined_with_pressure_l2 = 7071.067811900831
+  pressure_warning = 1
+Running test_BE2_state_pack_unpack ... PASS
+  vector_roundtrip_inf = 0
+  vector_symmetry_inf = 0
+  vector_trace_abs = 6.938893903907228e-18
+  field_roundtrip_inf = 1.387778780781446e-17
+  field_symmetry_inf = 0
+  field_trace_abs = 1.387778780781446e-17
+  pack_q_inf = 0
+  pack_v_inf = 0
+Running test_BE2_step1_full_parameter_startup_periodic ... PASS
+  initial_residual_norm = 1.24041666236414e-05
+  final_residual_norm = 6.975348753329314e-14
+  residual_reduction_ratio = 5.62339169165531e-09
+  newton_iterations = 1
+  gmres_iterations = 4
+  div_after_projection = 7.798749309823235e-09
+  pressure_mean = -1.27897692436818e-13
+  q_distance_to_lower = 0.3103836020236768
+  first_order_projection_factor = 1
+  source = full_parameter_first_order_startup
+  step1_formula = full_parameter_first_order
+Running test_BE2_step1_startup_periodic ... PASS
+  initial_residual_norm = 1.258139807150345e-05
+  final_residual_norm = 7.069548519859261e-14
+  residual_reduction_ratio = 5.619048439355569e-09
+  newton_iterations = 1
+  gmres_iterations = 4
+  div_before_projection = 0.2341297653662472
+  div_after_projection = 8.457093067546549e-09
+  pressure_mean = -2.415845301584341e-13
+  q_distance_to_lower = 0.3103835986734353
+  used_first_order_projection = 1
+  used_analytic_jvp = 1
+  source = fft_first_order_startup
+Running test_BE2_step2_continuous_forced_manufactured_smoke ... PASS
+  initial_residual_norm = 0.0001186769212267605
+  final_residual_norm = 2.251042357729357e-16
+  residual_reduction_ratio = 1.896781896985854e-12
+  q_l2 = 5.181993210227317e-13
+  v_l2 = 1.140343504011064e-11
+  vtilde_l2 = 2.0622408362352e-11
+  p_zero_mean_l2 = 4.629774677352516e-08
+  gradp_l2 = 4.629774677352503e-08
+  div_after_projection = 4.849350424217318e-18
+  q_distance_to_lower = 0.3253333448933319
+  used_analytic_jvp = 1
+Running test_BE2_step2_forced_manufactured_smoke ... PASS
+  initial_residual_norm = 1.051796797666353e-07
+  final_residual_norm = 3.934195423767756e-17
+  residual_reduction_ratio = 3.740451988917108e-10
+  q_l2 = 2.945031459157675e-19
+  v_l2 = 3.830413178633176e-18
+  vtilde_l2 = 4.479226397169142e-18
+  p_zero_mean_l2 = 1.922940838995139e-14
+  gradp_l2 = 1.798699003632491e-14
+  div_after_projection = 4.849328538537504e-18
+  q_distance_to_lower = 0.3253333593433192
+  used_analytic_jvp = 1
+Running test_BE2_step2_full_continuous_forced_manufactured_smoke ... PASS
+  initial_residual_norm = 1.053389521329036e-07
+  final_residual_norm = 2.563656484485846e-17
+  residual_reduction_ratio = 2.433721270790071e-10
+  q_l2 = 3.870081314434399e-12
+  v_l2 = 2.310231384241245e-11
+  vtilde_l2 = 4.238797552949758e-11
+  p_zero_mean_l2 = 9.57577705973097e-08
+  gradp_l2 = 9.575777059730947e-08
+  div_after_projection = 7.512136562649234e-17
+  q_distance_to_lower = 0.3326666676261085
+  qbar_projection_count = 0
+  used_analytic_jvp = 1
+  forcing_norm = 0.5031357735461515
+Running test_BE2_step2_newton_smoke ... PASS
+  initial_residual_norm = 1.240443922852574e-05
+  final_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  div_before_projection = 0.2341300411595576
+  div_after_projection = 7.880413756961026e-09
+  div_reduction_ratio = 7.880413756961026e-09
+  pressure_mean = 4.263256414560601e-13
+  q_min_lambda = -0.02294973041960676
+  q_max_lambda = 0.01997956062450655
+  q_min_distance_to_lower = 0.3103836029137266
+  q_min_distance_to_upper = 0.6466871060421601
+  q_close_to_boundary = 0
+  q_admissible = 1
+  used_analytic_jvp = 1
+  step_accepted = 1
+  reason = residual_tolerance
+Running test_BE2_step2_picard_smoke ... PASS
+  initial_residual_norm = 1.356384725191307e-05
+  final_residual_norm = 8.998388855352588e-06
+  residual_reduction_ratio = 0.6634097751346648
+  div_before_projection = 0.2341332786950209
+  div_after_projection = 2.662662063481432e-09
+  div_reduction_ratio = 1.137242035101632e-08
+  pressure_mean = 4.547473508864641e-13
+  q_shift_error = 0
+  v_shift_error = 0
+Running test_BE2_step_periodic_second_order ... PASS
+  newton_iterations = 2
+  gmres_iterations = 8
+  final_residual_norm = 2.424895191537344e-17
+  div_after_projection = 1.564198416109481e-07
+  q_margin_min = 0.309596382084919
+  max_closure_iter = 8
+Running test_BE2_step_summary_diagnostics ... PASS
+  initial_residual_norm = 1.240443922852574e-05
+  final_residual_norm = 3.511946059349733e-14
+  residual_reduction_ratio = 2.831200987525114e-09
+  iterations = 1
+  div_reduction_ratio = 7.880413756961026e-09
+  pressure_mean = 4.263256414560601e-13
+  q_distance_to_lower = 0.3103836029137266
+  q_distance_to_upper = 0.6466871060421601
+  state_shift_ok = 1
+Running test_BE2_stronger_reference_velocity_experiment ... PASS
+  dt_list = [1e-05 5e-06 2.5e-06]
+  dt_ref_list = [1.25e-06 6.25e-07 3.125e-07]
+  v_order_last_by_reference = [1.583574 1.2224664 1.0996055]
+  q_order_last_by_reference = [1.5849433 1.2223732 1.0995165]
+  v_order_variation = 0.4839684726286411
+  q_order_variation = 0.48542683193546
+  reference_quality_conclusion = reference_still_too_weak
+  v_machine_precision_plateau = 0
+  q_machine_precision_plateau = 0
+Running test_BE2_temporal_convergence_no_production_runner ... PASS
+  smoke_trajectory_helper_count = 1
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_temporal_convergence_smoke_experiment ... PASS
+  T = 2e-05
+  dt_list = [1e-05 5e-06 2.5e-06]
+  q_l2_errors = [9.814428e-12 2.1875053e-12]
+  v_l2_errors = [1.5596906e-08 5.2217331e-09]
+  p_l2_errors = [42129.092 28086.061]
+  combined_l2_errors = [42129.092 28086.061]
+  q_l2_order = 2.165617681200013
+  v_l2_order = 1.578659213687581
+  p_l2_order = 0.5849625007207825
+  combined_l2_order = 0.5849625007207825
+  is_informative = 1
+  min_q_margin = 0.3104464629073203
+  max_div_after_projection = 8.963527090674658e-09
+  max_residual_reduction_ratio = 6.484519360270372e-08
+  notes = informative smoke convergence diagnostics; not a production accuracy claim
+Running test_BE2_temporal_convergence_smoke_experiment_v2 ... PASS
+  T = 2e-05
+  dt_list = [1e-05 5e-06 2.5e-06]
+  dt_ref = 1.25e-06
+  q_l2_errors = [6.2843513e-08 2.6933641e-08 8.9779996e-09]
+  v_l2_errors = [2.0899142e-08 8.9566171e-09 2.9846936e-09]
+  combined_qv_l2_errors = [6.6227496e-08 2.8383833e-08 9.4611243e-09]
+  p_zero_mean_l2_errors = [49150.607 42129.092 28086.061]
+  gradp_l2_errors = [34813.183 29839.871 19893.247]
+  q_l2_orders = [1.2223546 1.5849433]
+  v_l2_orders = [1.2224179 1.5853711]
+  combined_qv_l2_orders = [1.2223609 1.5849859]
+  p_zero_mean_l2_orders = [0.22239242 0.5849625]
+  gradp_l2_orders = [0.22239242 0.5849625]
+  is_velocity_informative = 1
+  is_pressure_informative = 1
+  min_q_margin = 0.3104464675192967
+  max_div_after_projection = 4.882454766321822e-09
+  reference_quality = stronger_smoke_reference
+  startup_policy = fft_first_order_startup
+  startup_parameter_warning_present = 1
+  notes = velocity-focused smoke convergence is informative; this is not a production-grade second-order validation
+Running test_BE2_temporal_convergence_velocity_diagnostics ... PASS
+  dt_list = [1e-05 5e-06 2.5e-06]
+  dt_ref = 1.25e-06
+  T = 2e-05
+  v_errors = [2.0899142e-08 8.9566171e-09 2.9846936e-09]
+  vtilde_errors = [3.3132821e-07 1.4204728e-07 4.7348589e-08]
+  vprojected_errors = [2.0899142e-08 8.9566171e-09 2.9846936e-09]
+  projection_correction_errors = [3.3066803e-07 1.4176448e-07 4.7254404e-08]
+  v_orders = [1.2224179 1.5853711]
+  vtilde_orders = [1.2218898 1.5849779]
+  vprojected_orders = [1.2224179 1.5853711]
+  projection_correction_orders = [1.2218875 1.5849754]
+  velocity_order_conclusion = velocity_below_second_order_unresolved
+  max_div_after_projection = 1.220613691580456e-09
+  q_margin_min = 0.3104464675192967
+Running test_BE2_test_coverage_summary ... PASS
+  num_tests = 252
+  fourier_count = 6
+  projection_count = 15
+  quadrature_count = 4
+  admissibility_count = 5
+  closure_count = 10
+  residual_count = 29
+  jvp_count = 21
+  solver_count = 31
+  diagnostics_count = 37
+  no_fd_audit_count = 39
+Running test_BE2_unknown_qv_pack_unpack ... PASS
+  q_roundtrip_inf = 0
+  v_roundtrip_inf = 0
+  vector_length = 96
+  component_order_inf = 0
+Running test_BE2_velocity_convergence_with_fft_startup ... PASS
+  dt_list = [1e-05 5e-06 2.5e-06]
+  dt_ref = 1.25e-06
+  T = 2e-05
+  startup_policy = fft_first_order_startup
+  v_orders = [1.2224179 1.5853711]
+  vtilde_orders = [1.2218898 1.5849779]
+  vprojected_orders = [1.2224179 1.5853711]
+  q_orders = [1.2223546 1.5849433]
+  combined_qv_orders = [1.2223609 1.5849859]
+  max_div_after_projection = 1.220613691580456e-09
+  q_margin_min = 0.3104464675192967
+  reference_quality = stronger_smoke_reference
+  velocity_order_conclusion = velocity_below_second_order_unresolved
+  startup_parameter_warning_present = 1
+Running test_BE2_velocity_error_diagnostics ... PASS
+  v_l2 = 0.01527525231651947
+  v1_l2 = 0.007071067811865476
+  v2_l2 = 0.01414213562373095
+  v3_l2 = 0.02121320343559642
+  div_v_l2 = 0.06148953023596238
+  grad_v_l2 = 0.01957890020745122
+  v_component_dominance = v3
+Running test_BE2_velocity_order_diagnostics_no_production_runner ... PASS
+  checked_new_file_count = 5
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+Running test_BE2_velocity_reference_quality_report ... PASS
+  velocity_order_conclusion = velocity_below_second_order_reference_limited
+  reference_conclusion = reference_still_too_weak
+  startup_conclusion = startup_policy_not_dominant
+  term_scaling_conclusion = no_single_pressure_projection_dominance_detected
+  next_recommended_action = strengthen or replace the reference solution strategy
+Running test_BE2_velocity_residual_term_scaling ... PASS
+  dt_list = [1e-05 5e-06 2.5e-06]
+  rho_v_term_norm = [0.040607336 0.040607129 0.040607025]
+  adv_v_term_norm = [6.3197034e-09 1.4675382e-09 7.3376604e-10]
+  pressure_grad_norm = [0.040607794 0.040607358 0.04060714]
+  projection_correction_norm = [0.03691576 0.036915572 0.036915477]
+  velocity_residual_norm = [7.7700315e-18 9.4460499e-17 2.4083935e-17]
+  pressure_to_rho_ratio = [1.0000113 1.0000056 1.0000028]
+  projection_to_velocity_ratio = [0.90909091 0.90909091 0.90909091]
+  dominant_term = pressure_grad_norm
+  term_scaling_conclusion = no_single_pressure_projection_dominance_detected
+Running test_BE2_velocity_truncation_audit_no_formula_change ... PASS
+  audit_doc_count = 4
+  tex_required_pattern_count = 4
+  production_stepper_file_count = 0
+  production_solver_file_count = 0
+  trajectory_runner_file_count = 0
+  forbidden_matvec_hit_count = 0
+  dirichlet_second_order_file_count = 0
+  legendre_derivative_hit_count = 0
+  residual_mutation_inf = 0
+  jvp_mutation_inf = 0
+  legacy_recent_file_count = 0
+All BE2 tests passed.
+TEST_COUNT=252
+FAILURE_COUNT=0

@@ -1,0 +1,10 @@
+.idea/
+build/
+build-debug/
+build-release/
+cmake-build-*/
+*.dSYM/
+*.bin
+be_periodic_fft
+*.zip
+release/

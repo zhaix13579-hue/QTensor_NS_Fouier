@@ -1,0 +1,2 @@
+case_name,Nx,Ny,num_steps_requested,num_steps_completed,success,reason,conclusion,runtime_total,runtime_per_step,max_div_after_projection,min_q_margin,max_closure_iter,max_closure_grad_norm,closure_failure_count,newton_failure_count,mean_newton_iterations,mean_gmres_iterations,max_gmres_iterations,profile_runtime,pressure_diagnostic_only,production_validated
+"round44_profiled_n16_case",16,16,8,8,1,"completed","profiled_case_completed",34.56897308333333,4.321121635416667,7.89278202930565e-11,0.3080793922728172,8,9.01701951470609e-07,0,0,2,9.25,11,1,1,0

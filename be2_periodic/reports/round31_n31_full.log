@@ -1,0 +1,17 @@
+
+  opts = BE2_default_options();
+{函数或变量 'BE2_default_options' 无法识别。
+} 
+startup_be2
+diary('reports/round31_n31_full.log')
+
+  opts = BE2_default_options();
+  opts.Nx = 31;
+  opts.Ny = 31;
+  opts.T = 2e-3;
+  opts.ntime_list = [2,4,8,16,32,64,128,256,512];
+  opts.startup_policy = "fft_first_order_startup";
+  opts.run_spatial_check = false;
+
+  report = BE2_ntime_doubling_self_convergence_experiment(opts);
+<a href="matlab: opentoline('/home/zhx/Desktop/project_root/be2_periodic/src/ops/BE2_periodic_derivatives.m',12,1)">12  </a>        fy_pages(:, :, k) = real(ifft2(1i * ops.KY .* fhat));

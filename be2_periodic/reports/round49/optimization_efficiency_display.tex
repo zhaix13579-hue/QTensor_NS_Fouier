@@ -1,0 +1,13 @@
+% Round 49 optimization efficiency display
+% All runtime comparisons are MATLAB bounded benchmark results, not production-scale performance guarantees.
+\begin{tabular}{lrrrr}
+case & equivalent & runtime after & speedup & recommendation \\
+\hline
+baseline & 1 & 38.5953 & 1 & inconclusive \\
+closure\_parfor\_only & 1 & 36.909 & 1.04569 & parallel\_backend\_unavailable \\
+step\_local\_cache\_only & 1 & 3.40149 & 11.3466 & recommend\_next\_round \\
+newton\_local\_jvp\_cache\_only & 1 & 39.8232 & 0.969167 & keep\_experimental \\
+pointwise\_block\_jvp\_only & 1 & 43.5623 & 0.885979 & keep\_experimental \\
+gmres\_shape\_buffers\_only & 1 & 44.1486 & 0.874213 & keep\_experimental \\
+combined\_safe\_flags & 1 & 4.03537 & 9.56426 & parallel\_backend\_unavailable \\
+\end{tabular}

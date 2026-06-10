@@ -1,0 +1,12 @@
+% Round 51 efficiency summary
+% All runtime comparisons are bounded MATLAB benchmark results, not production-scale performance guarantees.
+\begin{tabular}{lrrr}
+case & grid & speedup & pass \\
+\hline
+closure\_parfor & 16 & 0.667773 & 1 \\
+closure\_parfor & 16 & 0.212427 & 1 \\
+closure\_parfor & 32 & 1.635 & 1 \\
+closure\_parfor & 32 & 1.23951 & 1 \\
+expanded\_pointwise\_jvp\_local\_apply & 8 & 1.03932 & 1 \\
+P0\_right\_preconditioned\_GMRES & NaN & 0.445613 & 0 \\
+\end{tabular}

@@ -1,0 +1,10 @@
+candidate_name,status,gmres_iterations,linear_residual,newton_residual_after_correction,runtime,setup_time,apply_time,success,reason,recommendation
+none,baseline,4,6.088223401409956e-13,1.508771746303524e-10,0.3301257083333333,0,0,1,unpreconditioned_GMRES_baseline,comparison_baseline
+P0_old,implemented,9,0.0001336490265734583,0.0001336490303211463,0.4650750833333333,0.001560291666666667,0.01073695833333333,1,linear_residual_degraded,reject_current_form
+P0s_spectral_only,implemented,9,0.0001336490265731474,0.0001336490303208247,0.3558891666666666,0.000529,0.004694374999999998,1,linear_residual_degraded,reject_current_form
+P0s_diag,implemented,9,0.0001336490860503986,0.000133649089860987,0.33071375,0.0004680833333333333,0.003888083333333334,1,linear_residual_degraded,reject_current_form
+P0s_block,implemented,9,0.000133649086082763,0.0001336490898934791,0.4298487083333333,0.0005615833333333333,0.01113775,1,linear_residual_degraded,reject_current_form
+P1_upper_rough,design_only,NaN,NaN,NaN,NaN,NaN,NaN,0,candidate_design_recorded_no_apply_this_round,implement_only_after_coupling_and_projection_audit
+P1_lower_rough,design_only,NaN,NaN,NaN,NaN,NaN,NaN,0,candidate_design_recorded_no_apply_this_round,implement_only_after_coupling_and_projection_audit
+P2_projection_velocity,implemented,9,0.0001336490858415786,0.000133649089709148,0.4150077083333333,0.0006891666666666667,0.005527083333333333,1,linear_residual_degraded,reject_current_form
+P3_additive_spectral_local,implemented,9,0.0001336490890172134,0.0001336490928273755,0.326437875,0.00050775,0.009195458333333333,1,linear_residual_degraded,reject_current_form

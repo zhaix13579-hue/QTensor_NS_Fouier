@@ -1,0 +1,3 @@
+grid,repeat_id,requested_worker_count,worker_count,parallel_pool_available,reason,serial_time,parallel_time_including_pool_startup,parallel_time_excluding_pool_startup,pool_startup_time,speedup_including_pool,speedup_excluding_pool,closure_rel_error,failure_count_serial,failure_count_parallel,equivalence_pass,backend_used,recommendation
+8,1,2,2,1,"parallel_pool_available",0.4023470833333334,12.124720375,0.8433825416666667,11.28133783333333,0.03318402989011887,0.4770635665972257,0,0,0,1,"parfor","long_run_only_or_experimental"
+16,1,2,2,1,"parallel_pool_available",0.4992827916666667,12.10347683333333,0.822139,11.28133783333333,0.04125118745149552,0.607297296037126,0,0,0,1,"parfor","long_run_only_or_experimental"
